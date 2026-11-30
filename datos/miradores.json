@@ -1,5 +1,12 @@
 [
   {
+    "nombre": "Ermita de Santa Justa",
+    "tipo": "Vistas al mar",
+    "direccion": "Ubiarco, Santillana del Mar",
+    "lat": 43.42595,
+    "lng": -4.09763
+  },
+  {
     "nombre": "Faro de Cabo Mayor",
     "tipo": "Vistas al mar",
     "direccion": "Faro de Cabo Mayor, Santander",
@@ -13,13 +20,6 @@
     ]
   },
   {
-    "nombre": "Peña Cabarga",
-    "tipo": "Vistas a la bahía",
-    "direccion": "Peña Cabarga, Medio Cudeyo",
-    "lat": 43.3791,
-    "lng": -3.7786
-  },
-  {
     "nombre": "Fuente Dé (teleférico)",
     "tipo": "Picos de Europa",
     "direccion": "Teleférico de Fuente Dé, Camaleño",
@@ -27,10 +27,10 @@
     "lng": -4.8088
   },
   {
-    "nombre": "Ermita de Santa Justa",
-    "tipo": "Vistas al mar",
-    "direccion": "Ubiarco, Santillana del Mar",
-    "lat": 43.42595,
-    "lng": -4.09763
+    "nombre": "Peña Cabarga",
+    "tipo": "Vistas a la bahía",
+    "direccion": "Peña Cabarga, Medio Cudeyo",
+    "lat": 43.3791,
+    "lng": -3.7786
   }
 ]

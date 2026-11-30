@@ -1,5 +1,34 @@
 [
   {
+    "nombre": "Cascada del Asón",
+    "tipo": "Cascada",
+    "direccion": "Nacimiento del río Asón, Soba",
+    "lat": 43.2049,
+    "lng": -3.58627
+  },
+  {
+    "nombre": "Cascada del Gándara",
+    "tipo": "Cascada",
+    "direccion": "Cascadas del río Gándara, Soba",
+    "lat": 43.1927,
+    "lng": -3.5664
+  },
+  {
+    "nombre": "Churrón de Borleña",
+    "tipo": "Cascada",
+    "direccion": "Borleña, Corvera de Toranzo",
+    "lat": 43.22917,
+    "lng": -3.97009
+  },
+  {
+    "nombre": "Costa Quebrada",
+    "tipo": "Costera",
+    "direccion": "Playa de La Arnía, Liencres (Piélagos)",
+    "lat": 43.4742,
+    "lng": -3.9159,
+    "nota": "Paseo precioso por los acantilados. El sendero sale de la playa de La Arnía."
+  },
+  {
     "nombre": "Dunas de Liencres",
     "tipo": "Costera",
     "direccion": "Parque Natural Dunas de Liencres, Piélagos",
@@ -7,6 +36,20 @@
     "lng": -3.9520,
     "detalles": { "Distancia": "por rellenar", "Dificultad": "por rellenar" },
     "nota": "Ejemplo: el punto marca el inicio. Enlaza el track con el campo web."
+  },
+  {
+    "nombre": "Faro del Caballo",
+    "tipo": "Costera",
+    "direccion": "Acceso al Faro del Caballo, Santoña",
+    "lat": 43.45147,
+    "lng": -3.42561
+  },
+  {
+    "nombre": "Los Ojos del Diablo",
+    "tipo": "Monte y costa",
+    "direccion": "Arcos de Llanegro, Liendo",
+    "lat": 43.40863,
+    "lng": -3.34032
   },
   {
     "nombre": "Monte Buciero",
@@ -17,19 +60,11 @@
     "web": "https://www.wikiloc.com"
   },
   {
-    "nombre": "Cascada del Gándara",
+    "nombre": "Pozo de la Arbencia",
     "tipo": "Cascada",
-    "direccion": "Cascadas del río Gándara, Soba",
-    "lat": 43.1927,
-    "lng": -3.5664
-  },
-  {
-    "nombre": "Costa Quebrada",
-    "tipo": "Costera",
-    "direccion": "Playa de La Arnía, Liencres (Piélagos)",
-    "lat": 43.4742,
-    "lng": -3.9159,
-    "nota": "Paseo precioso por los acantilados. El sendero sale de la playa de La Arnía."
+    "direccion": "Cascada de la Arbencia, Hermandad de Campoo de Suso",
+    "lat": 43.08711,
+    "lng": -4.14387
   },
   {
     "nombre": "Secuoyas del Monte Cabezón",
@@ -43,45 +78,10 @@
     ]
   },
   {
-    "nombre": "Cascada del Asón",
-    "tipo": "Cascada",
-    "direccion": "Nacimiento del río Asón, Soba",
-    "lat": 43.2049,
-    "lng": -3.58627
-  },
-  {
-    "nombre": "Churrón de Borleña",
-    "tipo": "Cascada",
-    "direccion": "Borleña, Corvera de Toranzo",
-    "lat": 43.22917,
-    "lng": -3.97009
-  },
-  {
-    "nombre": "Pozo de la Arbencia",
-    "tipo": "Cascada",
-    "direccion": "Cascada de la Arbencia, Hermandad de Campoo de Suso",
-    "lat": 43.08711,
-    "lng": -4.14387
-  },
-  {
-    "nombre": "Los Ojos del Diablo",
-    "tipo": "Monte y costa",
-    "direccion": "Arcos de Llanegro, Liendo",
-    "lat": 43.40863,
-    "lng": -3.34032
-  },
-  {
     "nombre": "Senda fluvial del Nansa",
     "tipo": "Senda fluvial",
     "direccion": "Muñorrodero, Val de San Vicente",
     "lat": 43.35769,
     "lng": -4.49574
-  },
-  {
-    "nombre": "Faro del Caballo",
-    "tipo": "Costera",
-    "direccion": "Acceso al Faro del Caballo, Santoña",
-    "lat": 43.45147,
-    "lng": -3.42561
   }
 ]

@@ -1,15 +1,17 @@
 [
   {
-    "nombre": "Santillana del Mar",
-    "tipo": "Medieval",
-    "direccion": "Santillana del Mar, Cantabria",
-    "lat": 43.3907,
-    "lng": -4.108,
-    "nota": "Ejemplo: escribe aquí qué ver y cuánto tiempo dedicarle.",
-    "destacado": true,
-    "etiquetas": [
-      "Para pasear"
-    ]
+    "nombre": "Bárcena Mayor",
+    "tipo": "Montaña",
+    "direccion": "Bárcena Mayor, Los Tojos, Cantabria",
+    "lat": 43.143,
+    "lng": -4.1933
+  },
+  {
+    "nombre": "Carmona",
+    "tipo": "Interior",
+    "direccion": "Carmona, Cabuérniga",
+    "lat": 43.2542,
+    "lng": -4.35911
   },
   {
     "nombre": "Comillas",
@@ -17,13 +19,6 @@
     "direccion": "Comillas, Cantabria",
     "lat": 43.3855,
     "lng": -4.2901
-  },
-  {
-    "nombre": "San Vicente de la Barquera",
-    "tipo": "Costero",
-    "direccion": "San Vicente de la Barquera, Cantabria",
-    "lat": 43.3832,
-    "lng": -4.4003
   },
   {
     "nombre": "Liérganes",
@@ -40,11 +35,23 @@
     "lng": -4.6234
   },
   {
-    "nombre": "Bárcena Mayor",
-    "tipo": "Montaña",
-    "direccion": "Bárcena Mayor, Los Tojos, Cantabria",
-    "lat": 43.143,
-    "lng": -4.1933
+    "nombre": "San Vicente de la Barquera",
+    "tipo": "Costero",
+    "direccion": "San Vicente de la Barquera, Cantabria",
+    "lat": 43.3832,
+    "lng": -4.4003
+  },
+  {
+    "nombre": "Santillana del Mar",
+    "tipo": "Medieval",
+    "direccion": "Santillana del Mar, Cantabria",
+    "lat": 43.3907,
+    "lng": -4.108,
+    "nota": "Ejemplo: escribe aquí qué ver y cuánto tiempo dedicarle.",
+    "destacado": true,
+    "etiquetas": [
+      "Para pasear"
+    ]
   },
   {
     "nombre": "Suances",
@@ -52,12 +59,5 @@
     "direccion": "Suances, Cantabria",
     "lat": 43.42601,
     "lng": -4.04157
-  },
-  {
-    "nombre": "Carmona",
-    "tipo": "Interior",
-    "direccion": "Carmona, Cabuérniga",
-    "lat": 43.2542,
-    "lng": -4.35911
   }
 ]
