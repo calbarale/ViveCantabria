@@ -87,11 +87,19 @@
     z-index: 50;
     padding: env(safe-area-inset-top) 20px 0;
     background: #fdeedf;   /* opaca siempre: el contenido nunca se ve por detrás */
-    transition: background-color 0.2s, box-shadow 0.2s;
   }
-  .barra.con-sombra {
+  /* La sombra vive en una capa aparte y solo se anima su opacidad */
+  .barra::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
     box-shadow: 0 1px 0 var(--linea), 0 8px 20px rgba(58, 35, 24, 0.07);
+    opacity: 0;
+    transition: opacity 0.2s;
+    pointer-events: none;
   }
+  .barra.con-sombra::after { opacity: 1; }
   .barra-in {
     max-width: 1240px;
     height: var(--alto-barra);
@@ -364,6 +372,9 @@
     border: 1.5px solid var(--linea);
     border-radius: 22px;
     overflow: hidden;
+    /* Con muchos sitios, el navegador solo pinta las tarjetas que están a la vista */
+    content-visibility: auto;
+    contain-intrinsic-size: auto 190px;
   }
   .tarjeta.activa { border-color: var(--ink); box-shadow: 0 0 0 3px var(--naranja); }
 
@@ -455,7 +466,7 @@
   }
   .chip-radio select:disabled { cursor: default; color: var(--ink-suave); }
 
-  .pin-wrap { width: 34px; height: 42px; cursor: pointer; background: none; border: 0; }
+  .pin-wrap { width: 34px; height: 42px; padding: 0; cursor: pointer; background: none; border: 0; }
   .pin-wrap.activo { z-index: 3; }
   .pin {
     --c: var(--naranja);
@@ -514,6 +525,7 @@
     color: var(--ink);
     box-shadow: 0 24px 60px rgba(58, 35, 24, 0.4);
     overflow: auto;
+    overscroll-behavior: contain;   /* al llegar al final de la ficha no se mueve la página de detrás */
   }
   dialog::backdrop { background: rgba(58, 35, 24, 0.55); }
   .det-media { --c: var(--naranja); position: relative; display: grid; place-items: center; height: 200px; background: color-mix(in srgb, var(--c) 30%, #fff); font-size: 80px; }
@@ -554,6 +566,8 @@
   /* ---------- Móvil ---------- */
   @media (max-width: 820px) {
     :root { --alto-barra: 58px; }
+    /* Los saltos y el foco dejan sitio también a la barra de navegación de abajo */
+    html { scroll-padding-bottom: calc(var(--alto-nav) + env(safe-area-inset-bottom) + 12px); }
     body { padding-bottom: calc(var(--alto-nav) + env(safe-area-inset-bottom)); }
     .barra { padding: env(safe-area-inset-top) 16px 0; }
     .marca svg { width: 38px; height: 38px; }
@@ -707,11 +721,8 @@
     // ---------- Utilidades ----------
     const $ = (s) => document.querySelector(s);
 
-    // La barra fija se vuelve opaca con sombra en cuanto se baja un poco
+    // La barra fija gana sombra en cuanto se baja un poco (se actualiza junto con la navegación)
     const barra = $('.barra');
-    const sombraBarra = () => barra.classList.toggle('con-sombra', scrollY > 4);
-    addEventListener('scroll', sombraBarra, { passive: true });
-    sombraBarra();
 
     const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => (
       { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]
@@ -730,9 +741,13 @@
       el.classList.toggle('error', esError);
     }
 
+    const fmtMetros = new Intl.NumberFormat('es-ES', { style: 'unit', unit: 'meter', unitDisplay: 'short', maximumFractionDigits: 0 });
+    const fmtKm = new Intl.NumberFormat('es-ES', { style: 'unit', unit: 'kilometer', unitDisplay: 'short', maximumFractionDigits: 1 });
+    // Espacio duro entre n\u00FAmero y unidad para que nunca se separen
+    const sinCorte = (t) => t.replace(/\s/g, '\u00A0');
     function formatoDistancia(m) {
-      if (m < 1000) return Math.round(m / 10) * 10 + '\u00A0m';
-      return (m / 1000).toLocaleString('es-ES', { maximumFractionDigits: 1 }) + '\u00A0km';
+      if (m < 1000) return sinCorte(fmtMetros.format(Math.round(m / 10) * 10));
+      return sinCorte(fmtKm.format(m / 1000));
     }
 
     // Distancia en línea recta entre dos puntos {lat, lng}
@@ -1012,7 +1027,12 @@
 
       sitios.forEach((s) => {
         const v = vis.includes(s);
-        if (v && !s.visible) { s.marcador.addTo(mapa); s.visible = true; }
+        if (v && !s.visible) {
+          s.marcador.addTo(mapa);
+          // MapLibre pone "Marcador" como nombre al añadirlo; se recupera el nombre del sitio
+          s.marcador.getElement().setAttribute('aria-label', `${s.r.nombre}, ${s.r.categoria}`);
+          s.visible = true;
+        }
         else if (!v && s.visible) { s.marcador.remove(); s.visible = false; }
       });
 
@@ -1080,10 +1100,9 @@
 
     function crearMarcador(s) {
       const r = s.r;
-      const el = document.createElement('div');
+      const el = document.createElement('button');
+      el.type = 'button';
       el.className = 'pin-wrap';
-      el.tabIndex = 0;
-      el.setAttribute('role', 'button');
       el.setAttribute('aria-label', `${r.nombre}, ${r.categoria}`);
       el.innerHTML = `<span class="pin" style="--c:${colorDe(r.categoria)}"><i class="pin-ico" aria-hidden="true">${iconoDe(r.categoria)}</i></span>`;
 
@@ -1264,9 +1283,11 @@
     ];
 
     function marcarNav() {
-      let activo = zonaActual();
-      if (activo === 'nav-mapa' && soloGuardados) activo = 'nav-guardados';
+      // Lecturas primero (posiciones), escrituras después (clases)
       $('#nav-recomendados').hidden = $('#recomendados').hidden;
+      let activo = zonaActual();
+      barra.classList.toggle('con-sombra', scrollY > 4);
+      if (activo === 'nav-mapa' && soloGuardados) activo = 'nav-guardados';
       document.querySelectorAll('.nav-it').forEach((b) => {
         const si = b.id === activo;
         b.classList.toggle('activo', si);
@@ -1308,8 +1329,18 @@
       }
       return actual;
     }
-    addEventListener('scroll', () => marcarNav(), { passive: true });
-    addEventListener('resize', () => marcarNav());
+    // Una sola actualización por fotograma: primero se mide todo y luego se cambian las clases
+    let pendienteScroll = false;
+    function alDesplazar() {
+      if (pendienteScroll) return;
+      pendienteScroll = true;
+      requestAnimationFrame(() => {
+        pendienteScroll = false;
+        marcarNav();
+      });
+    }
+    addEventListener('scroll', alDesplazar, { passive: true });
+    addEventListener('resize', alDesplazar);
     marcarNav();
 
     // ---------- Punto de referencia (tu ubicación o un lugar buscado) ----------
@@ -1353,7 +1384,7 @@
         const datos = await res.json();
 
         if (!datos.length) {
-          estado('No encuentro ese sitio. Prueba con el pueblo o con la calle y el pueblo.', true);
+          estado('No aparece ese sitio. Prueba con el pueblo o con la calle y el pueblo.', true);
           return;
         }
         const d = datos[0];
@@ -1540,7 +1571,8 @@
     // Si no hay ubicación, se pide escribir un sitio para poder ordenar por distancia.
     function pedirLugar(motivo) {
       estado(motivo + ' Escribe dónde estás (un pueblo o tu alojamiento) para ordenar los sitios por distancia.', true);
-      campo.focus({ preventScroll: true });
+      // En móvil no se pone el foco: abriría el teclado y taparía media pantalla
+      if (!tactil.matches) campo.focus({ preventScroll: true });
     }
 
     function ubicar(modo = 'lista') {
@@ -1566,7 +1598,7 @@
         (err) => {
           boton?.removeAttribute('aria-busy');
           const mensajes = {
-            1: 'No tenemos permiso para ver tu ubicación.',
+            1: 'La web no tiene permiso para ver tu ubicación.',
             2: 'No se pudo determinar tu posición.',
             3: 'La ubicación tardó demasiado.'
           };
@@ -1645,7 +1677,7 @@
       } else if (navigator.permissions) {
         navigator.permissions.query({ name: 'geolocation' })
           .then((p) => {
-            if (p.state === 'denied') pedirLugar('No tenemos permiso para ver tu ubicación.');
+            if (p.state === 'denied') pedirLugar('La web no tiene permiso para ver tu ubicación.');
             else ubicar('lista');
           })
           .catch(() => ubicar('lista'));
