@@ -25,5 +25,12 @@
     "direccion": "Teleférico de Fuente Dé, Camaleño",
     "lat": 43.1488,
     "lng": -4.8088
+  },
+  {
+    "nombre": "Ermita de Santa Justa",
+    "tipo": "Vistas al mar",
+    "direccion": "Ubiarco, Santillana del Mar",
+    "lat": 43.42595,
+    "lng": -4.09763
   }
 ]

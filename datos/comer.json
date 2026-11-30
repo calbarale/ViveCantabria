@@ -1,53 +1,269 @@
 [
   {
-    "nombre": "Cafetería de ejemplo",
-    "tipo": "Desayunos",
-    "direccion": "Calle de ejemplo 1, Santander",
-    "lat": 43.4645,
-    "lng": -3.8085,
-    "nota": "Ejemplo: sustituye estos sitios por los tuyos. Es un nombre inventado.",
+    "nombre": "El Cazurro",
+    "tipo": "Cocina tradicional",
+    "direccion": "Barrio La Arnía, Liencres (Piélagos)",
+    "lat": 43.47273,
+    "lng": -3.91725,
+    "nota": "Con vistas al mar.",
     "etiquetas": [
-      "Brunch",
       "Con vistas"
     ]
   },
   {
-    "nombre": "Bar de ejemplo",
-    "tipo": "Rabas y raciones",
-    "direccion": "Calle de ejemplo 2, Santander",
-    "lat": 43.4605,
-    "lng": -3.813
+    "nombre": "Avrile",
+    "tipo": "Brunch",
+    "direccion": "Calle Abra del Pas, Mogro (Miengo)",
+    "lat": 43.44085,
+    "lng": -3.96128,
+    "nota": "Restaurante muy bonito con vistas a las dunas de Liencres, tipo brunch.",
+    "etiquetas": [
+      "Con vistas",
+      "Brunch"
+    ]
   },
   {
-    "nombre": "Restaurante de ejemplo 1",
-    "tipo": "Marisco",
-    "direccion": "Calle de ejemplo 3, Santoña",
-    "lat": 43.4449,
-    "lng": -3.4554,
-    "detalles": {
-      "Reserva": "recomendada (ejemplo)"
-    }
+    "nombre": "Chiringuito de Los Locos",
+    "tipo": "Chiringuito",
+    "direccion": "Calle Los Locos, Suances",
+    "lat": 43.44053,
+    "lng": -4.04605,
+    "nota": "Con vistas a la playa de Los Locos.",
+    "etiquetas": [
+      "Con vistas"
+    ]
   },
   {
-    "nombre": "Restaurante de ejemplo 2",
-    "tipo": "Pescado",
-    "direccion": "Calle de ejemplo 4, San Vicente de la Barquera",
-    "lat": 43.3832,
-    "lng": -4.4003
+    "nombre": "Chiringuito de la playa de Tagle",
+    "tipo": "Chiringuito",
+    "direccion": "Playa de Tagle (El Sable), Suances",
+    "lat": 43.42784,
+    "lng": -4.09398,
+    "etiquetas": [
+      "Con vistas"
+    ]
   },
   {
-    "nombre": "Mesón de ejemplo",
+    "nombre": "Las Olas",
     "tipo": "Cocina tradicional",
-    "direccion": "Plaza de ejemplo 5, Comillas",
-    "lat": 43.3855,
-    "lng": -4.2901,
-    "web": "https://ejemplo.com"
+    "direccion": "Barrio Corbanera 98, La Maruca (Santander)",
+    "lat": 43.4781,
+    "lng": -3.83689,
+    "etiquetas": [
+      "Con vistas"
+    ]
   },
   {
-    "nombre": "Casa de comidas de ejemplo",
+    "nombre": "Sunset Gastronomía",
+    "tipo": "Cocina tradicional",
+    "direccion": "Avenida Francisco Giner de los Ríos, San Vicente de la Barquera",
+    "lat": 43.38586,
+    "lng": -4.38673,
+    "etiquetas": [
+      "Con vistas"
+    ]
+  },
+  {
+    "nombre": "El Remedio",
+    "tipo": "Cocina tradicional",
+    "direccion": "Ermita del Remedio, Ruiloba",
+    "lat": 43.39188,
+    "lng": -4.26192,
+    "etiquetas": [
+      "Con vistas"
+    ]
+  },
+  {
+    "nombre": "Pascual \"El Chili\"",
+    "tipo": "Cocina tradicional",
+    "direccion": "Paseo Pereda 4, Santoña",
+    "lat": 43.43906,
+    "lng": -3.44664
+  },
+  {
+    "nombre": "Palacio de los Acevedo",
+    "tipo": "Cocina tradicional",
+    "direccion": "Barrio La Plaza 2, Hoznayo (Entrambasaguas)",
+    "lat": 43.38872,
+    "lng": -3.70083
+  },
+  {
+    "nombre": "Coventosa",
     "tipo": "Cocina de montaña",
-    "direccion": "Calle de ejemplo 6, Potes",
-    "lat": 43.1537,
-    "lng": -4.6234
+    "direccion": "Barrio Asón 26, Arredondo",
+    "lat": 43.23972,
+    "lng": -3.60648
+  },
+  {
+    "nombre": "El Pozo",
+    "tipo": "Cocina tradicional",
+    "direccion": "Calle Inés Diego del Noval 60, Cueto (Santander)",
+    "lat": 43.48366,
+    "lng": -3.79982
+  },
+  {
+    "nombre": "El Baruco",
+    "tipo": "Cocina tradicional",
+    "direccion": "Barrio La Iglesia, Anero (Ribamontán al Monte)",
+    "lat": 43.39744,
+    "lng": -3.65276
+  },
+  {
+    "nombre": "El Caserío",
+    "tipo": "Rabas y raciones",
+    "direccion": "Calle Los Locos 1, Suances",
+    "lat": 43.44066,
+    "lng": -4.04483,
+    "nota": "Muy buenas rabas.",
+    "etiquetas": [
+      "Rabas"
+    ]
+  },
+  {
+    "nombre": "La Tucho",
+    "tipo": "Rabas y raciones",
+    "direccion": "Calle Corbán 12, San Román de la Llanilla (Santander)",
+    "lat": 43.46613,
+    "lng": -3.86781,
+    "nota": "Rabas.",
+    "etiquetas": [
+      "Rabas"
+    ]
+  },
+  {
+    "nombre": "Wabi Sabi",
+    "tipo": "Café y repostería",
+    "direccion": "Calle San Celedonio 43, Santander",
+    "lat": 43.46487,
+    "lng": -3.80571
+  },
+  {
+    "nombre": "La Oca en el Océano",
+    "tipo": "Café y repostería",
+    "direccion": "Barrio Monasterio 61, Ruente",
+    "lat": 43.26105,
+    "lng": -4.26421
+  },
+  {
+    "nombre": "El Bodi",
+    "tipo": "Pinchos y tortilla",
+    "direccion": "Calle de la Autonomía 2, Santander",
+    "lat": 43.48332,
+    "lng": -3.79109,
+    "etiquetas": [
+      "Tortilla"
+    ]
+  },
+  {
+    "nombre": "Cañadío",
+    "tipo": "Pinchos y tortilla",
+    "direccion": "Plaza de Cañadío 5, Santander",
+    "lat": 43.46332,
+    "lng": -3.80158,
+    "nota": "Para mí, la mejor tortilla.",
+    "etiquetas": [
+      "Tortilla"
+    ]
+  },
+  {
+    "nombre": "La Tertulia",
+    "tipo": "Pinchos y tortilla",
+    "direccion": "Calle La Pereda 8A, Santander",
+    "lat": 43.48113,
+    "lng": -3.7969,
+    "etiquetas": [
+      "Tortilla"
+    ]
+  },
+  {
+    "nombre": "El Sol",
+    "tipo": "Pinchos y tortilla",
+    "direccion": "Calle Santa Lucía, Santander",
+    "lat": 43.46432,
+    "lng": -3.79944,
+    "etiquetas": [
+      "Tortilla"
+    ]
+  },
+  {
+    "nombre": "Centro Botín",
+    "tipo": "Pinchos y tortilla",
+    "direccion": "Muelle de Albareda, Santander",
+    "lat": 43.46022,
+    "lng": -3.80432,
+    "nota": "La cafetería del Centro Botín.",
+    "etiquetas": [
+      "Tortilla",
+      "Con vistas"
+    ]
+  },
+  {
+    "nombre": "Bar del Puerto",
+    "tipo": "Vermut y aperitivo",
+    "direccion": "Calle Peña Herbosa, Santander",
+    "lat": 43.46357,
+    "lng": -3.79694,
+    "etiquetas": [
+      "Vermut"
+    ]
+  },
+  {
+    "nombre": "Solórzano",
+    "tipo": "Vermut y aperitivo",
+    "direccion": "Calle Peña Herbosa 17, Santander",
+    "lat": 43.46355,
+    "lng": -3.79833,
+    "nota": "Vermut y rabas.",
+    "etiquetas": [
+      "Vermut",
+      "Rabas"
+    ]
+  },
+  {
+    "nombre": "La Mar",
+    "tipo": "Marisco",
+    "direccion": "Calle Peña Herbosa, Santander",
+    "lat": 43.46347,
+    "lng": -3.79911,
+    "nota": "Ostras.",
+    "etiquetas": [
+      "Vermut",
+      "Ostras"
+    ]
+  },
+  {
+    "nombre": "Mercado del Este",
+    "tipo": "Mercado gastronómico",
+    "direccion": "Calle Bailén, Santander",
+    "lat": 43.46226,
+    "lng": -3.804,
+    "nota": "Puestos de comida con mesas en el centro.",
+    "etiquetas": [
+      "Vermut"
+    ]
+  },
+  {
+    "nombre": "La Prensa",
+    "tipo": "Cocina tradicional",
+    "direccion": "Barrio La Torre 86, Monte (Santander)",
+    "lat": 43.47001,
+    "lng": -3.82452
+  },
+  {
+    "nombre": "Fusta & Cebada",
+    "tipo": "Café y repostería",
+    "direccion": "Calle Cascabel 137, Gornazo (Miengo)",
+    "lat": 43.40981,
+    "lng": -3.98787
+  },
+  {
+    "nombre": "Posada del Mar",
+    "tipo": "Vermut y aperitivo",
+    "direccion": "Calle Castelar 19, Santander",
+    "lat": 43.46315,
+    "lng": -3.79381,
+    "etiquetas": [
+      "Vermut"
+    ]
   }
 ]

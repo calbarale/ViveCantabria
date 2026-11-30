@@ -45,5 +45,19 @@
     "direccion": "Bárcena Mayor, Los Tojos, Cantabria",
     "lat": 43.143,
     "lng": -4.1933
+  },
+  {
+    "nombre": "Suances",
+    "tipo": "Costero",
+    "direccion": "Suances, Cantabria",
+    "lat": 43.42601,
+    "lng": -4.04157
+  },
+  {
+    "nombre": "Carmona",
+    "tipo": "Interior",
+    "direccion": "Carmona, Cabuérniga",
+    "lat": 43.2542,
+    "lng": -4.35911
   }
 ]
