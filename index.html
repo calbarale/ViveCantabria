@@ -32,6 +32,11 @@
     --fuente-texto: "Nunito", "Segoe UI", system-ui, sans-serif;
     --alto-nav: 68px;
     --alto-barra: 68px;
+    /* Tres radios: grande para contenedores, medio para piezas pequeñas, pequeño para etiquetas.
+       Píldora solo para botones; círculo para botones de icono. */
+    --r-grande: 20px;
+    --r-medio: 12px;
+    --r-peq: 6px;
   }
 
   * { box-sizing: border-box; }
@@ -72,13 +77,14 @@
     background: var(--naranja);
     color: var(--ink);
     font-weight: 700;
-    border-radius: 12px;
+    border-radius: var(--r-medio);
     text-decoration: none;
   }
   .saltar:focus { top: 12px; }
 
   .btn, .chip, .cat, .nav-it, .tarjeta-cuerpo, .corazon, .pildora { touch-action: manipulation; font-family: inherit; }
   svg { display: block; }
+  .ico-cat { width: 1em; height: 1em; }
 
   /* ---------- Barra fija: logo + navegación (en móvil la navegación va abajo) ---------- */
   .barra {
@@ -109,7 +115,7 @@
     justify-content: space-between;
     gap: 16px;
   }
-  .marca { display: flex; align-items: center; gap: 10px; color: inherit; text-decoration: none; border-radius: 14px; }
+  .marca { display: flex; align-items: center; gap: 10px; color: inherit; text-decoration: none; border-radius: var(--r-medio); }
   .marca svg { width: 46px; height: 46px; flex: none; }
   .marca h1 { font-weight: 700; font-size: 2rem; line-height: 1; letter-spacing: -0.01em; white-space: nowrap; }
   .marca h1 span { color: var(--naranja-osc); }
@@ -121,21 +127,11 @@
     overflow-x: clip;
     padding: 6px 20px 26px;
   }
-  .hero::before, .hero::after {
-    content: "";
-    position: absolute;
-    border-radius: 50%;
-    background: #f9d3b1;
-    opacity: 0.6;
-    z-index: -1;
-  }
-  .hero::before { width: 360px; height: 360px; right: -90px; top: -150px; }
-  .hero::after { width: 200px; height: 200px; left: -90px; top: 90px; background: #fbdcc0; }
 
   .hero-in { max-width: 1240px; margin: 0 auto; }
 
   .lema {
-    margin: 8px 0 0;
+    margin: 18px 0 22px;
     font-family: var(--fuente-titulo);
     font-size: clamp(1.6rem, 4.2vw, 2.6rem);
     line-height: 1.12;
@@ -143,7 +139,6 @@
     font-weight: 700;
     text-wrap: balance;
   }
-  .subrayado { width: 120px; height: 10px; margin: 6px 0 20px; }
 
   .buscador { display: flex; flex-wrap: wrap; gap: 10px 12px; align-items: center; max-width: 760px; }
 
@@ -155,7 +150,7 @@
     height: 58px;
     padding: 0 68px 0 52px;
     border: 1.5px solid var(--linea);
-    border-radius: 999px;
+    border-radius: var(--r-medio);
     font: inherit;
     color: var(--ink);
     background: #fff;
@@ -203,7 +198,7 @@
     display: inline-flex; align-items: center; gap: 8px;
     padding: 9px 16px;
     border: 0;
-    border-radius: 999px;
+    border-radius: var(--r-medio);
     background: transparent;
     color: var(--ink);
     font-size: 0.98rem;
@@ -213,7 +208,7 @@
     cursor: pointer;
   }
   .nav-it svg { width: 22px; height: 22px; }
-  .nav-it:hover { background: rgba(240, 138, 62, 0.16); }
+  .nav-it:hover { background: rgba(58, 35, 24, 0.07); }
   .nav-it.activo { background: var(--melocoton); }
   .nav-it[hidden] { display: none; }
   .txt-corto { display: none; }
@@ -242,15 +237,15 @@
     list-style: none;
     background: #fff;
     color: var(--ink);
-    border-radius: 22px;
+    border-radius: var(--r-grande);
     box-shadow: 0 14px 34px rgba(58, 35, 24, 0.22);
     max-height: min(60vh, 360px);
     overflow: auto;
   }
-  .sug-grupo { padding: 8px 12px 4px; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink-suave); }
-  .sug { display: grid; gap: 1px; padding: 10px 12px; border-radius: 14px; cursor: pointer; touch-action: manipulation; }
+  .sug-grupo { padding: 8px 12px 4px; font-size: 0.85rem; font-weight: 700; color: var(--ink-suave); }
+  .sug { display: grid; gap: 1px; padding: 10px 12px; border-radius: var(--r-medio); cursor: pointer; touch-action: manipulation; }
   .sug:hover { background: #fdf1e6; }
-  .sug[aria-selected="true"] { background: var(--melocoton); box-shadow: inset 4px 0 0 var(--naranja); }
+  .sug[aria-selected="true"] { background: var(--melocoton); }
   .sug b { font-weight: 700; overflow-wrap: anywhere; }
   .sug span { font-size: 0.88rem; color: var(--ink-suave); overflow-wrap: anywhere; }
 
@@ -259,8 +254,8 @@
   .seccion { margin-top: 26px; }
   .seccion-cab { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 12px; }
   .seccion h2 { font-size: 1.5rem; font-weight: 600; }
-  .ver-todo { color: var(--naranja-osc); font-weight: 700; text-decoration: none; white-space: nowrap; }
-  .ver-todo:hover { text-decoration: underline; }
+  .ver-todo { color: var(--ink); font-weight: 700; white-space: nowrap; text-underline-offset: 3px; }
+  .ver-todo:hover { text-decoration-thickness: 2px; }
 
   /* ---------- Recomendaciones ---------- */
   .destacados {
@@ -275,25 +270,16 @@
     position: relative;
     flex: 0 0 min(88%, 420px);
     height: 240px;
-    border-radius: 26px;
+    border-radius: var(--r-grande);
     overflow: hidden;
     scroll-snap-align: start;
     color: #fff;
     background: linear-gradient(135deg, var(--c), color-mix(in srgb, var(--c) 55%, #3a2318));
   }
-  .dest-fondo { position: absolute; inset: 0; display: grid; place-items: center; font-size: 84px; opacity: 1; }
-  .dest-fondo .ico { opacity: 0.35; }
+  .dest-fondo { position: absolute; inset: 0; display: grid; place-items: center; font-size: 96px; opacity: 1; }
+  .dest-fondo .ico { opacity: 0.4; }
   .dest-fondo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
   .dest::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(40, 20, 10, 0.82) 8%, rgba(40, 20, 10, 0.05) 62%); }
-  .insignia {
-    position: absolute; z-index: 2; left: 14px; top: 14px;
-    padding: 5px 12px;
-    border-radius: 999px;
-    background: #fde9c4;
-    color: var(--ink);
-    font-size: 0.85rem;
-    font-weight: 700;
-  }
   .dest .corazon { position: absolute; z-index: 2; right: 12px; top: 12px; color: #fff; background: rgba(40, 20, 10, 0.28); }
   .dest-pie { position: absolute; z-index: 2; left: 18px; right: 16px; bottom: 16px; display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; }
   .dest-nombre { font-size: 1.5rem; font-weight: 600; line-height: 1.1; overflow-wrap: anywhere; text-shadow: 0 1px 6px rgba(0, 0, 0, 0.5); }
@@ -332,9 +318,10 @@
   .cat-ico {
     display: grid; place-items: center;
     width: 76px; height: 76px;
-    border-radius: 24px;
+    border-radius: var(--r-grande);
     background: color-mix(in srgb, var(--c) 22%, #fff);
-    font-size: 36px;
+    color: color-mix(in srgb, var(--c) 70%, var(--ink));
+    font-size: 38px;
     line-height: 1;
     border: 3px solid transparent;
   }
@@ -370,13 +357,13 @@
     position: relative;
     background: var(--tarjeta);
     border: 1.5px solid var(--linea);
-    border-radius: 22px;
+    border-radius: var(--r-grande);
     overflow: hidden;
     /* Con muchos sitios, el navegador solo pinta las tarjetas que están a la vista */
     content-visibility: auto;
     contain-intrinsic-size: auto 190px;
   }
-  .tarjeta.activa { border-color: var(--ink); box-shadow: 0 0 0 3px var(--naranja); }
+  .tarjeta.activa { border-color: var(--ink); box-shadow: 0 0 0 2px var(--ink); }
 
   .tarjeta-cuerpo {
     display: grid;
@@ -398,10 +385,11 @@
     position: relative;
     display: grid; place-items: center;
     width: 104px; height: 104px;
-    border-radius: 18px;
+    border-radius: var(--r-medio);
     overflow: hidden;
     background: color-mix(in srgb, var(--c) 26%, #fff);
-    font-size: 42px;
+    color: color-mix(in srgb, var(--c) 70%, var(--ink));
+    font-size: 44px;
   }
   .media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 
@@ -413,11 +401,11 @@
   .nota { font-size: 0.92rem; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   .mini-detalles { font-size: 0.88rem; color: var(--ink-suave); overflow-wrap: anywhere; }
   .etiquetas { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
-  .etiqueta { padding: 2px 10px; border-radius: 999px; background: var(--melocoton); font-size: 0.82rem; font-weight: 700; }
+  .etiqueta { padding: 2px 9px; border-radius: var(--r-peq); background: var(--melocoton); font-size: 0.82rem; font-weight: 700; }
 
   .acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 4px 14px 14px; }
-  .acciones a { color: var(--ink); font-weight: 700; font-size: 0.92rem; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--naranja); text-decoration-thickness: 2px; }
-  .acciones a:hover { text-decoration-color: var(--ink); }
+  .acciones a { color: var(--ink); font-weight: 700; font-size: 0.92rem; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--ink-suave); text-decoration-thickness: 1.5px; }
+  .acciones a:hover { text-decoration-color: var(--ink); text-decoration-thickness: 2px; }
   .acciones .btn-det { margin-left: auto; padding: 7px 14px; }
 
   .corazon {
@@ -434,9 +422,9 @@
   .corazon[aria-pressed="true"] svg { fill: #e5484d; stroke: #e5484d; }
   .dest .corazon[aria-pressed="true"] svg { fill: #ff6b6f; stroke: #ff6b6f; }
   .tarjeta > .corazon { position: absolute; right: 8px; top: 8px; }
-  .corazon:hover { background: rgba(240, 138, 62, 0.16); }
+  .corazon:hover { background: rgba(58, 35, 24, 0.07); }
 
-  .vacio { padding: 18px; border: 2px dashed var(--linea); border-radius: 18px; color: var(--ink-suave); }
+  .vacio { padding: 18px; border: 2px dashed var(--linea); border-radius: var(--r-grande); color: var(--ink-suave); }
 
   /* ---------- Mapa ---------- */
   .mapa-wrap {
@@ -444,7 +432,7 @@
     top: calc(var(--alto-barra) + 16px);
     height: min(calc(100vh - var(--alto-barra) - 32px), 760px);
     height: min(calc(100dvh - var(--alto-barra) - 32px), 760px);
-    border-radius: 26px;
+    border-radius: var(--r-grande);
     overflow: hidden;
     border: 1.5px solid var(--linea);
   }
@@ -488,14 +476,15 @@
     background: #fff;
     transform: rotate(45deg);
     font-style: normal;
-    font-size: 12px;
+    font-size: 14px;
     line-height: 1;
+    color: color-mix(in srgb, var(--c) 75%, var(--ink));
   }
   .pin-wrap.activo .pin { background: var(--ink); transform: rotate(-45deg) scale(1.18); }
 
   .yo { width: 20px; height: 20px; border-radius: 50%; background: var(--azul); border: 3px solid #fff; box-shadow: 0 0 0 8px rgba(11, 107, 203, 0.2), 0 1px 4px rgba(0, 0, 0, 0.35); }
 
-  .maplibregl-ctrl-group { border-radius: 16px; overflow: hidden; }
+  .maplibregl-ctrl-group { border-radius: var(--r-medio); overflow: hidden; }
   .maplibregl-ctrl-group button { width: 42px; height: 42px; }
   .maplibregl-ctrl-group.ctrl-ubic-grupo { border-radius: 50%; margin-bottom: 8px; box-shadow: 0 3px 12px rgba(58, 35, 24, 0.3); }
   .ctrl-ubicacion { width: 50px !important; height: 50px !important; }
@@ -505,20 +494,20 @@
   }
   .ctrl-ubicacion[aria-busy="true"] { opacity: 0.45; }
 
-  .maplibregl-popup-content { font-family: var(--fuente-texto); padding: 14px 40px 14px 16px; border-radius: 18px; }
+  .maplibregl-popup-content { font-family: var(--fuente-texto); padding: 14px 40px 14px 16px; border-radius: var(--r-medio); }
   .maplibregl-popup-close-button { width: 36px; height: 36px; font-size: 22px; color: var(--ink); }
   .pop { display: grid; gap: 3px; }
   .pop strong { font-family: var(--fuente-titulo); font-weight: 600; font-size: 1.1rem; }
   .pop span { color: var(--ink-suave); font-size: 0.92rem; }
   .pop .acc { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin-top: 8px; }
-  .pop a { color: var(--ink); font-weight: 700; font-size: 0.92rem; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--naranja); text-decoration-thickness: 2px; }
+  .pop a { color: var(--ink); font-weight: 700; font-size: 0.92rem; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--ink-suave); text-decoration-thickness: 1.5px; }
   .pop .btn-det { padding: 6px 12px; font-size: 0.88rem; }
 
   /* ---------- Ficha de detalle ---------- */
   dialog {
     padding: 0;
     border: 0;
-    border-radius: 28px;
+    border-radius: var(--r-grande);
     width: min(520px, calc(100% - 32px));
     max-height: min(88vh, 760px);
     background: var(--tarjeta);
@@ -528,7 +517,7 @@
     overscroll-behavior: contain;   /* al llegar al final de la ficha no se mueve la página de detrás */
   }
   dialog::backdrop { background: rgba(58, 35, 24, 0.55); }
-  .det-media { --c: var(--naranja); position: relative; display: grid; place-items: center; height: 200px; background: color-mix(in srgb, var(--c) 30%, #fff); font-size: 80px; }
+  .det-media { --c: var(--naranja); position: relative; display: grid; place-items: center; height: 200px; background: color-mix(in srgb, var(--c) 30%, #fff); color: color-mix(in srgb, var(--c) 70%, var(--ink)); font-size: 88px; }
   .det-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
   .det-cerrar {
     position: absolute; right: 12px; top: 12px; z-index: 2;
@@ -581,19 +570,19 @@
       background: var(--tarjeta);
       border-top: 1.5px solid var(--linea);
     }
-    .nav-it { flex: 1 1 0; min-width: 0; flex-direction: column; gap: 2px; padding: 4px 2px; border-radius: 14px; font-size: 0.74rem; justify-content: center; white-space: nowrap; }
+    .nav-it { flex: 1 1 0; min-width: 0; flex-direction: column; gap: 2px; padding: 4px 2px; border-radius: var(--r-medio); font-size: 0.74rem; justify-content: center; white-space: nowrap; }
     .txt-largo { display: none; }
     .txt-corto { display: inline; }
-    .nav-it.activo { background: transparent; color: var(--naranja-osc); }
+    .nav-it.activo { background: var(--melocoton); color: var(--ink); }
     .nav-it:hover { background: transparent; }
     main { padding: 4px 16px 28px; }
     .seccion h2 { font-size: 1.35rem; }
     .cerca-grid { grid-template-columns: 1fr; gap: 16px; }
-    .mapa-wrap { position: relative; top: 0; order: -1; height: 56vh; height: 56dvh; border-radius: 22px; }
+    .mapa-wrap { position: relative; top: 0; order: -1; height: 56vh; height: 56dvh; border-radius: var(--r-grande); }
     .tarjeta-cuerpo { grid-template-columns: 88px 1fr; padding-right: 50px; }
-    .media { width: 88px; height: 88px; font-size: 36px; }
+    .media { width: 88px; height: 88px; font-size: 38px; }
     .dest { flex-basis: 86%; height: 220px; }
-    dialog { width: 100%; max-width: none; margin: auto 0 0; border-radius: 28px 28px 0 0; max-height: 92vh; }
+    dialog { width: 100%; max-width: none; margin: auto 0 0; border-radius: var(--r-grande) var(--r-grande) 0 0; max-height: 92vh; }
   }
 
   @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
@@ -638,7 +627,6 @@
   <section class="hero" id="inicio" aria-label="Buscar sitios">
     <div class="hero-in">
       <p class="lema">Descubre los mejores sitios de Cantabria cerca de ti</p>
-      <svg class="subrayado" viewBox="0 0 120 10" aria-hidden="true"><path d="M2 7C30 1 70 1 118 6" stroke="#f08a3e" stroke-width="3.2" fill="none" stroke-linecap="round"/></svg>
 
       <form id="form-busqueda" class="buscador" role="search">
         <div class="campo-busqueda">
@@ -703,12 +691,23 @@
     //  Para añadir una nueva: crea el archivo en datos/ y añádela aquí.
     // =====================================================
     const CATEGORIAS = [
-      { nombre: 'Comer',     archivo: 'datos/comer.json',     color: '#f08a3e', icono: '🍽️' },
-      { nombre: 'Miradores', archivo: 'datos/miradores.json', color: '#e5594b', icono: '🌅' },
-      { nombre: 'Rutas',     archivo: 'datos/rutas.json',     color: '#4e9f5b', icono: '🥾' },
-      { nombre: 'Pueblos',   archivo: 'datos/pueblos.json',   color: '#8a63c9', icono: '🏘️' },
-      { nombre: 'Playas',    archivo: 'datos/playas.json',    color: '#2fa7b8', icono: '🏖️' }
+      { nombre: 'Comer',     archivo: 'datos/comer.json',     color: '#f08a3e', icono: 'comer' },
+      { nombre: 'Miradores', archivo: 'datos/miradores.json', color: '#e5594b', icono: 'miradores' },
+      { nombre: 'Rutas',     archivo: 'datos/rutas.json',     color: '#4e9f5b', icono: 'rutas' },
+      { nombre: 'Pueblos',   archivo: 'datos/pueblos.json',   color: '#8a63c9', icono: 'pueblos' },
+      { nombre: 'Playas',    archivo: 'datos/playas.json',    color: '#2fa7b8', icono: 'playas' }
     ];
+    // Iconos de categoría (mismo trazo que los de la navegación). Se dimensionan con font-size.
+    const ICONOS = {
+      comer: '<path d="M7 3v18M4.5 3v5a2.5 2.5 0 0 0 5 0V3M17.5 21V3c-2.2 1.3-3.5 4-3.5 7.5h3.5"/>',
+      miradores: '<path d="M2.5 18.5h19M6 15a6 6 0 0 1 12 0M12 4.5v2M5.3 8.3l1.4 1.4M18.7 8.3l-1.4 1.4M6.5 21.5h11"/>',
+      rutas: '<path d="m2.5 20 6.5-11 4 6.5 2.5-3.5 6 8z"/><path d="m9 9 1.6 2.6"/>',
+      pueblos: '<path d="M3 21V11l5-4 5 4v10M13 21v-7.5l4-3 4 3V21M1.5 21h21M6.5 21v-4h3v4"/>',
+      playas: '<path d="M4 12a8 8 0 0 1 16 0zM12 12v6.5"/><path d="M2.5 21c1.6 0 1.6-1 3.2-1s1.6 1 3.2 1 1.6-1 3.2-1 1.6 1 3.2 1 1.6-1 3.2-1 1.6 1 3.2 1"/>',
+      todos: '<circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/>',
+      sitio: '<path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>'
+    };
+    const svgIcono = (clave) => `<svg class="ico-cat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONOS[clave] || ICONOS.sitio}</svg>`;
     const REGION = 'Cantabria';
     const BBOX_REGION = '-4.9,42.7,-3.1,43.6';   // oeste, sur, este, norte (para predicción y búsqueda)
     const RADIOS = [0, 1, 2, 5, 10, 25, 50];      // km (0 = sin límite)
@@ -716,7 +715,7 @@
 
     const catDe = (cat) => CATEGORIAS.find((c) => c.nombre === cat) || {};
     const colorDe = (cat) => catDe(cat).color || '#8fa3a0';
-    const iconoDe = (cat) => catDe(cat).icono || '📍';
+    const iconoDe = (cat) => svgIcono(catDe(cat).icono);
 
     // ---------- Utilidades ----------
     const $ = (s) => document.querySelector(s);
@@ -770,7 +769,6 @@
     const urlRuta = (r) => 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(textoMaps(r));
 
     const SVG_PIN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>';
-    const SVG_FLECHA = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
     const SVG_CORAZON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-8-5-8-10.7A4.6 4.6 0 0 1 12 7a4.6 4.6 0 0 1 8 2.8c0 5.7-8 10.7-8 10.7z"/></svg>';
 
     // Si una foto no carga, se quita y se ve el icono de la categoría
@@ -974,7 +972,7 @@
         ${corazonHtml(s)}
         <div class="acciones">
           <a href="${urlRuta(r)}" target="_blank" rel="noopener">${esRuta ? 'Cómo llegar al inicio' : 'Cómo llegar'}</a>
-          <button type="button" class="btn-det" data-i="${s.i}">Ver detalles ${SVG_FLECHA}</button>
+          <button type="button" class="btn-det" data-i="${s.i}">Ver detalles</button>
         </div>
       </li>`;
     }
@@ -985,14 +983,13 @@
       return `<li class="dest" style="--c:${colorDe(r.categoria)}">
         <div class="dest-fondo"><span class="ico" aria-hidden="true">${iconoDe(r.categoria)}</span>${
           f ? `<img src="${esc(f)}" alt="" loading="lazy" decoding="async">` : ''}</div>
-        <span class="insignia">Muy recomendado ★</span>
         ${corazonHtml(s)}
         <div class="dest-pie">
           <div>
             <h3 class="dest-nombre" translate="no">${esc(r.nombre)}</h3>
             <p class="dest-meta">${s.dist != null ? formatoDistancia(s.dist) + '  ·  ' : ''}${esc(r.tipo || r.categoria)}</p>
           </div>
-          <button type="button" class="btn-det" data-i="${s.i}">Ver detalles ${SVG_FLECHA}</button>
+          <button type="button" class="btn-det" data-i="${s.i}">Ver detalles</button>
         </div>
       </li>`;
     }
@@ -1178,7 +1175,7 @@
       const tile = (valor, icono, color) =>
         `<button type="button" class="cat" aria-pressed="${filtroCat === valor}" data-valor="${esc(valor)}" style="--c:${color}">
            <span class="cat-ico" aria-hidden="true">${icono}</span><span>${esc(valor)}</span></button>`;
-      cont.innerHTML = tile('Todos', '🧭', '#f08a3e') + presentes.map((c) => tile(c.nombre, c.icono, c.color)).join('');
+      cont.innerHTML = tile('Todos', svgIcono('todos'), '#6b5648') + presentes.map((c) => tile(c.nombre, svgIcono(c.icono), c.color)).join('');
     }
 
     function construirFiltrosTipo() {
