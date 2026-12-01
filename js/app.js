@@ -266,7 +266,7 @@ function mediaHtml(r) {
   return f ? `<span class="media"><img src="${esc(f)}" alt="" loading="lazy" decoding="async" width="48" height="48"></span>` : '';
 }
 
-// Una fila de la tabla: nombre y distancia; categoría y dirección; la nota en una línea
+// Una fila de la tabla: nombre y distancia; categoría y dirección; la nota en una línea; las etiquetas
 function tarjetaHtml(s) {
   const r = s.r;
   const esRuta = r.categoria === 'Rutas';
@@ -278,6 +278,7 @@ function tarjetaHtml(s) {
         <span class="linea2"><span class="meta">${lineaCategoria(r)}</span>${r.direccion ? `<span class="dir">${esc(r.direccion)}</span>` : ''}</span>
         ${r.nota ? `<span class="nota">${esc(r.nota)}</span>` : ''}
         ${miniDetalles(r)}
+        ${etiquetasHtml(r)}
       </span>
       ${s.dist != null ? `<span class="dist num">${formatoDistancia(s.dist)}</span>` : ''}
     </button>
