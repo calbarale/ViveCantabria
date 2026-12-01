@@ -38,7 +38,8 @@
     "nota": "Hamburguesas premiadas, a dos minutos de la playa.",
     "etiquetas": [
       "Hamburguesas"
-    ]
+    ],
+    "web": "https://www.instagram.com/binukasburger/"
   },
   {
     "nombre": "Boca Burger",
@@ -133,7 +134,8 @@
     "lng": -3.68421,
     "etiquetas": [
       "Pizza"
-    ]
+    ],
+    "web": "https://www.ganasdelena.com/"
   },
   {
     "nombre": "El Baruco",
@@ -156,7 +158,8 @@
     "nota": "Varios locales en la ciudad.",
     "etiquetas": [
       "Tortilla"
-    ]
+    ],
+    "web": "https://bodisantander.com/"
   },
   {
     "nombre": "El Bulín de la Tasca",
@@ -239,7 +242,8 @@
     "nota": "Hay que probar sus patatas bravas.",
     "etiquetas": [
       "Tortilla"
-    ]
+    ],
+    "web": "https://www.instagram.com/elsolsantander/"
   },
   {
     "nombre": "Eleonora",
@@ -415,7 +419,8 @@
     "etiquetas": [
       "Pizza",
       "Para llevar"
-    ]
+    ],
+    "web": "https://www.instagram.com/nuvolaloredo/"
   },
   {
     "nombre": "Palacio de los Acevedo",
