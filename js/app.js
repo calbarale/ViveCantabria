@@ -394,6 +394,10 @@ function quitarSeleccion() {
   if (s.marcador.getPopup().isOpen()) s.marcador.togglePopup();
 }
 
+// En el móvil el mapa es bajo: el sitio se pone por debajo del centro para que
+// su recuadro quepa encima sin quedar tapado por el filtro de distancia y el zoom.
+const desplazamiento = () => [0, esMovil() ? Math.round($('#mapa').clientHeight * 0.28) : 0];
+
 function destacar(s, volar) {
   if (activo && activo !== s) {
     const previo = activo;
@@ -405,7 +409,7 @@ function destacar(s, volar) {
   marcarActivo(s, true);
 
   if (volar) {
-    mapa.easeTo({ center: [s.r.lng, s.r.lat], zoom: Math.max(mapa.getZoom(), 14), duration: dur(600) });
+    mapa.easeTo({ center: [s.r.lng, s.r.lat], zoom: Math.max(mapa.getZoom(), 14), offset: desplazamiento(), duration: dur(600) });
     abrirPopup(s);
     const m = $('.mapa-wrap').getBoundingClientRect();
     if (m.top < 0 || m.bottom > innerHeight) $('.mapa-wrap').scrollIntoView({ behavior: suave(), block: esMovil() ? 'start' : 'center' });
@@ -413,9 +417,8 @@ function destacar(s, volar) {
     // En escritorio la lista está al lado del mapa y se lleva el sitio a la vista.
     document.getElementById('t-' + s.i)?.scrollIntoView({ block: 'nearest', behavior: suave() });
   } else {
-    // En el móvil la página no se mueve: se centra el sitio, un poco por debajo
-    // del centro, para que su recuadro quepa entero encima del marcador.
-    mapa.easeTo({ center: [s.r.lng, s.r.lat], offset: [0, 90], duration: dur(400) });
+    // En el móvil la página no se mueve: se centra el sitio en el mapa.
+    mapa.easeTo({ center: [s.r.lng, s.r.lat], offset: desplazamiento(), duration: dur(400) });
   }
 }
 
