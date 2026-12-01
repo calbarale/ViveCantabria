@@ -242,6 +242,19 @@
     ]
   },
   {
+    "nombre": "La Cantina de Fontibre",
+    "tipos": [
+      "Cocina tradicional"
+    ],
+    "direccion": "Plaza del Ebro, Fontibre (Hermandad de Campoo de Suso)",
+    "lat": 43.01755,
+    "lng": -4.18871,
+    "nota": "Sitio muy acogedor.",
+    "etiquetas": [
+      "Opción vegana"
+    ]
+  },
+  {
     "nombre": "La Mar",
     "tipos": [
       "Marisco"
@@ -317,6 +330,19 @@
     ]
   },
   {
+    "nombre": "Mesón Dos Pozos y Jimena",
+    "tipos": [
+      "Cocina tradicional"
+    ],
+    "direccion": "Avenida Menéndez Pelayo 30, Santa Cruz de Bezana",
+    "lat": 43.44751,
+    "lng": -3.9047,
+    "nota": "Premio al mejor cachopo de Cantabria.",
+    "etiquetas": [
+      "Cachopo"
+    ]
+  },
+  {
     "nombre": "Núvola",
     "tipos": [
       "Pizzería"
@@ -348,6 +374,20 @@
     "lat": 43.43906,
     "lng": -3.44664,
     "nota": "Pescado"
+  },
+  {
+    "nombre": "Pastelería Hojaldrería Cristina",
+    "tipos": [
+      "Café y repostería"
+    ],
+    "direccion": "Barrio Piedrahita, Santoña",
+    "lat": 43.4579,
+    "lng": -3.48496,
+    "nota": "Dulces para llevar. Donuts increíbles.",
+    "etiquetas": [
+      "Para llevar",
+      "Hojaldre"
+    ]
   },
   {
     "nombre": "Pepillo's Pizza",

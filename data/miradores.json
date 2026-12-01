@@ -1,5 +1,18 @@
 [
   {
+    "nombre": "Acantilado del Bolao",
+    "tipos": [
+      "Vistas al mar"
+    ],
+    "direccion": "El Bolao, Toñanes (Alfoz de Lloredo)",
+    "lat": 43.39919,
+    "lng": -4.19871,
+    "nota": "Cascada junto a un viejo molino que cae directamente al mar.",
+    "etiquetas": [
+      "Vistas al mar"
+    ]
+  },
+  {
     "nombre": "Ermita de Santa Justa",
     "tipos": [
       "Vistas al mar"
@@ -30,6 +43,19 @@
     "direccion": "Teleférico de Fuente Dé, Camaleño",
     "lat": 43.1488,
     "lng": -4.8088
+  },
+  {
+    "nombre": "Los Tranquilos",
+    "tipos": [
+      "Vistas a la bahía"
+    ],
+    "direccion": "Barrio El Bosque, Loredo (Ribamontán al Mar)",
+    "lat": 43.46976,
+    "lng": -3.72639,
+    "nota": "Vistas a las playas de Loredo y Somo, y a Santander al otro lado de la bahía.",
+    "etiquetas": [
+      "Vistas al mar"
+    ]
   },
   {
     "nombre": "Peña Cabarga",
