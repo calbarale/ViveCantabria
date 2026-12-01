@@ -39,6 +39,18 @@
     ]
   },
   {
+    "nombre": "Boca Burger",
+    "tipos": [
+      "Hamburguesas"
+    ],
+    "direccion": "Calle de la Tejera, Sarón (Santa María de Cayón)",
+    "lat": 43.32537,
+    "lng": -3.85379,
+    "etiquetas": [
+      "Hamburguesas"
+    ]
+  },
+  {
     "nombre": "Cafetería Nubes",
     "tipos": [
       "Pinchos y tortilla"
@@ -276,6 +288,19 @@
     "lat": 43.26105,
     "lng": -4.26421,
     "nota": "Meriendas espectaculares en un sitio único."
+  },
+  {
+    "nombre": "La Terrazuca de Gerra",
+    "tipos": [
+      "Chiringuito"
+    ],
+    "direccion": "Barrio Gerra, San Vicente de la Barquera",
+    "lat": 43.39602,
+    "lng": -4.3521,
+    "nota": "Preciosas vistas.",
+    "etiquetas": [
+      "Con vistas"
+    ]
   },
   {
     "nombre": "La Tertulia",
