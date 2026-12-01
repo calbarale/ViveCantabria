@@ -1,13 +1,13 @@
 // =====================================================
 //  CATEGORÍAS: un archivo JSON por categoría.
-//  Para añadir una nueva: crea el archivo en datos/ y añádela aquí.
+//  Para añadir una nueva: crea el archivo en data/ y añádela aquí.
 // =====================================================
 const CATEGORIAS = [
-  { nombre: 'Comer',     archivo: 'datos/comer.json',     color: 'var(--color-cat-comer)', icono: 'comer' },
-  { nombre: 'Miradores', archivo: 'datos/miradores.json', color: 'var(--color-cat-miradores)', icono: 'miradores' },
-  { nombre: 'Rutas',     archivo: 'datos/rutas.json',     color: 'var(--color-cat-rutas)', icono: 'rutas' },
-  { nombre: 'Pueblos',   archivo: 'datos/pueblos.json',   color: 'var(--color-cat-pueblos)', icono: 'pueblos' },
-  { nombre: 'Playas',    archivo: 'datos/playas.json',    color: 'var(--color-cat-playas)', icono: 'playas' }
+  { nombre: 'Comer',     archivo: 'data/comer.json',     color: 'var(--color-cat-comer)', icono: 'comer' },
+  { nombre: 'Miradores', archivo: 'data/miradores.json', color: 'var(--color-cat-miradores)', icono: 'miradores' },
+  { nombre: 'Rutas',     archivo: 'data/rutas.json',     color: 'var(--color-cat-rutas)', icono: 'rutas' },
+  { nombre: 'Pueblos',   archivo: 'data/pueblos.json',   color: 'var(--color-cat-pueblos)', icono: 'pueblos' },
+  { nombre: 'Playas',    archivo: 'data/playas.json',    color: 'var(--color-cat-playas)', icono: 'playas' }
 ];
 // Iconos de categoría (mismo trazo que los de la navegación). Se dimensionan con font-size.
 const ICONOS = {
