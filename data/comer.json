@@ -384,7 +384,8 @@
   {
     "nombre": "Los Pasiegos de Diego",
     "tipos": [
-      "Hamburguesas"
+      "Hamburguesas",
+      "Café y repostería"
     ],
     "direccion": "Barrio Las Barreras, Hoznayo (Entrambasaguas)",
     "lat": 43.38848,
