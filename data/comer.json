@@ -267,6 +267,18 @@
     ]
   },
   {
+    "nombre": "Núvola",
+    "tipo": "Pizzería",
+    "direccion": "Calle Coterillo 2, Loredo (Ribamontán al Mar)",
+    "lat": 43.46093,
+    "lng": -3.72015,
+    "nota": "Pizzas, calzones y ensaladas caseras para llevar.",
+    "etiquetas": [
+      "Pizza",
+      "Para llevar"
+    ]
+  },
+  {
     "nombre": "Palacio de los Acevedo",
     "tipo": "Cocina tradicional",
     "direccion": "Barrio La Plaza 2, Hoznayo (Entrambasaguas)",
