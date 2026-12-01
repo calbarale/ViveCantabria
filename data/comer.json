@@ -244,6 +244,18 @@
     ]
   },
   {
+    "nombre": "Los Pasiegos de Diego",
+    "tipo": "Hamburguesas",
+    "direccion": "Barrio Las Barreras, Hoznayo (Entrambasaguas)",
+    "lat": 43.38848,
+    "lng": -3.68881,
+    "nota": "Hamburguesa McPasiega, con carne Wagyu de su propia ganadería. Además, sobaos y quesadas de su obrador.",
+    "etiquetas": [
+      "Hamburguesas",
+      "Sobaos y quesadas"
+    ]
+  },
+  {
     "nombre": "Mercado del Este",
     "tipo": "Mercado gastronómico",
     "direccion": "Calle Bailén, Santander",
