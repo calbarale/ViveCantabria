@@ -443,6 +443,13 @@ function crearMarcador(s) {
 // ---------- Ficha de detalle ----------
 const dlg = $('#detalle');
 
+// Texto del botón según adónde lleva el enlace del sitio
+function textoWeb(url) {
+  if (/instagram\.com/i.test(url)) return 'Instagram';
+  if (/facebook\.com/i.test(url)) return 'Facebook';
+  return 'Web';
+}
+
 function abrirDetalle(s) {
   const r = s.r;
   const f = urlSegura(r.foto);
@@ -466,10 +473,10 @@ function abrirDetalle(s) {
       <div class="det-acciones">
         <a class="btn-prim" href="${urlVer(r)}" target="_blank" rel="noopener">Ver en Google Maps</a>
         <a class="btn-sec" href="${urlRuta(r)}" target="_blank" rel="noopener">${esRuta ? 'Cómo llegar al inicio' : 'Cómo llegar'}</a>
+        ${web ? `<a class="btn-sec" href="${esc(web)}" target="_blank" rel="noopener">${esRuta ? 'Ver ruta' : textoWeb(web)}</a>` : ''}
       </div>
       <div class="det-otras">
         <button type="button" class="enlace" data-mapa="${s.i}">Ver en el mapa</button>
-        ${web ? `<a href="${esc(web)}" target="_blank" rel="noopener">${esRuta ? 'Ver ruta' : 'Más información'}</a>` : ''}
         ${corazonHtml(s)}
       </div>
     </div>`;
@@ -931,7 +938,8 @@ $('#btn-ubicacion').addEventListener('click', () => ubicar('lista'));
 // ---------- Carga de datos: un archivo por categoría ----------
 async function cargarDatos() {
   const resultados = await Promise.allSettled(
-    CATEGORIAS.map((c) => fetch(c.archivo).then((r) => {
+    // no-cache: el navegador pregunta siempre si hay datos nuevos (si no, el móvil enseña los viejos)
+    CATEGORIAS.map((c) => fetch(c.archivo, { cache: 'no-cache' }).then((r) => {
       if (!r.ok) throw new Error('HTTP ' + r.status);
       return r.json();
     }))

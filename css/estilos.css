@@ -502,7 +502,7 @@
     .dest-acc { grid-column: 2 / -1; justify-content: space-between; }
     .cerca-grid { grid-template-columns: minmax(0, 1fr); }
     .mapa-wrap { position: relative; top: 0; order: -1; height: 56svh; }
-    dialog { width: 100%; max-width: none; margin: auto 0 0; max-height: 92dvh; }
+    dialog { width: 100%; max-width: none; margin: auto 0 0; max-height: 92dvh; padding-bottom: env(safe-area-inset-bottom); }
   }
 
   @media (prefers-reduced-motion: reduce) {
