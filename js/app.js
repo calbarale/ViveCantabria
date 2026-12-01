@@ -288,24 +288,6 @@ function tarjetaHtml(s) {
   </li>`;
 }
 
-// Recomendaciones: otra tabla corta en la hoja
-function destacadoHtml(s) {
-  const r = s.r;
-  const f = urlSegura(r.foto);
-  return `<li class="dest" style="--c:${colorDe(r.categoria)}">
-    <span class="dest-ico" aria-hidden="true">${f ? `<img src="${esc(f)}" alt="" loading="lazy" decoding="async" width="40" height="40">` : iconoDe(r.categoria)}</span>
-    <span class="dest-txt">
-      <h3 class="dest-nombre" translate="no">${esc(r.nombre)}</h3>
-      <span class="dest-meta">${esc(r.categoria)}${textoTipos(r)}</span>
-    </span>
-    ${s.dist != null ? `<span class="dest-dist num">${formatoDistancia(s.dist)}</span>` : '<span class="dest-dist"></span>'}
-    <span class="dest-acc">
-      <button type="button" class="btn-det" data-i="${s.i}">Ver detalles</button>
-      ${corazonHtml(s)}
-    </span>
-  </li>`;
-}
-
 function popupHtml(s) {
   const r = s.r;
   return `<div class="pop" style="--c:${colorDe(r.categoria)}">
@@ -320,16 +302,6 @@ function popupHtml(s) {
 }
 
 // ---------- Pintar ----------
-function pintarDestacados() {
-  // Primero se ordena por distancia y luego se cogen los 8 más cercanos.
-  const d = sitios.filter((s) => s.r.destacado === true);
-  if (origen) d.sort((a, b) => a.dist - b.dist);
-  d.splice(8);
-  $('#recomendados').hidden = !d.length;
-  $('#nav-recomendados').hidden = !d.length;
-  $('#destacados').innerHTML = d.map(destacadoHtml).join('');
-}
-
 function pintar() {
   const vis = visibles();
   if (origen) vis.sort((a, b) => a.dist - b.dist);
@@ -358,7 +330,6 @@ function pintar() {
       ? `${n}, del más cercano al más lejano (distancia en línea recta)`
       : `${n}. Busca dónde estás para ordenarlos por cercanía.`;
 
-  pintarDestacados();
   if (activo && vis.includes(activo)) marcarActivo(activo, true);
 }
 
@@ -502,7 +473,7 @@ dlg.addEventListener('click', (e) => {
   if (m) { dlg.close(); destacar(sitios[Number(m.dataset.mapa)], true); }
 });
 
-// Acciones comunes (tarjetas, recomendaciones, popups y ficha)
+// Acciones comunes (tarjetas, popups y ficha)
 document.addEventListener('click', (e) => {
   const d = e.target.closest('.btn-det');
   if (d) { abrirDetalle(sitios[Number(d.dataset.i)]); return; }
@@ -604,26 +575,17 @@ document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape' && !dlg.open) quitarSeleccion();
 });
 
-// "Ver todo" quita filtros y muestra el listado completo
-$('#ver-todo').addEventListener('click', () => {
-  filtroCat = 'Todos'; filtroTipo = 'Todos'; soloGuardados = false;
-  actualizarNavGuardados();
-  cambiarFiltros();
-});
-
 // ---------- Navegación (Inicio / Mapa / Guardados) ----------
 // Solo un botón resaltado a la vez: el de la sección en la que estás.
 // En "Cerca de ti" se resalta Guardados en vez de Mapa si estás viendo tus guardados.
 const ZONAS = [
   ['nav-inicio', '#inicio'],
-  ['nav-recomendados', '#recomendados'],
   ['nav-categorias', '#categorias-sec'],
   ['nav-mapa', '#cerca']
 ];
 
 function marcarNav() {
   // Lecturas primero (posiciones), escrituras después (clases)
-  $('#nav-recomendados').hidden = $('#recomendados').hidden;
   let activo = zonaActual();
   barra.classList.toggle('con-sombra', scrollY > 4);
   if (activo === 'nav-mapa' && soloGuardados) activo = 'nav-guardados';

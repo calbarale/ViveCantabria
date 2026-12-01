@@ -254,27 +254,6 @@
     padding-bottom: var(--space-sm); margin-bottom: var(--space-md);
     border-bottom: var(--rule-hair) solid var(--color-rule-2);
   }
-  .ver-todo { font: 500 var(--text-sm)/1.3 var(--font-body); white-space: nowrap; }
-
-  /* ---------- Recomendaciones: una tabla corta en la hoja ---------- */
-  .destacados {
-    list-style: none; margin: 0; padding: 0;
-    border-top: var(--rule-hair) solid var(--color-rule-2);
-  }
-  .dest {
-    --c: var(--color-cat-otro);
-    display: grid; grid-template-columns: 32px minmax(0, 1fr) auto auto; align-items: center; gap: var(--space-sm) var(--space-md);
-    padding: var(--space-sm) 0;
-    border-top: var(--rule-hair) solid var(--color-rule);
-  }
-  .dest:first-child { border-top: 0; }
-  .dest-ico { display: grid; place-items: center; width: 32px; height: 32px; color: var(--color-muted); font-size: 26px; }
-  .dest-ico img { width: 32px; height: 32px; object-fit: cover; outline: var(--rule-hair) solid var(--color-rule-2); outline-offset: -1px; }
-  .dest-txt { display: grid; gap: var(--space-3xs); min-width: 0; }
-  .dest-nombre { font-size: var(--text-lg); letter-spacing: -0.01em; line-height: 1.2; }
-  .dest-meta { font-size: var(--text-sm); color: var(--color-muted); }
-  .dest-dist { font-size: var(--text-md); font-weight: 500; color: var(--color-ink); text-align: right; white-space: nowrap; }
-  .dest-acc { display: flex; align-items: center; gap: var(--space-xs); }
 
   /* ---------- Categorías y tipos ---------- */
   .categorias { display: flex; flex-wrap: wrap; gap: var(--space-xs); }
@@ -498,8 +477,6 @@
     .btn-buscar { flex: 1; }
     main { padding-bottom: var(--space-2xl); }
     .seccion h2 { font-size: var(--text-xl); }
-    .dest { grid-template-columns: 32px minmax(0, 1fr) auto; }
-    .dest-acc { grid-column: 2 / -1; justify-content: space-between; }
     .cerca-grid { grid-template-columns: minmax(0, 1fr); }
     .mapa-wrap { position: relative; top: 0; order: -1; height: 56svh; }
     dialog { width: 100%; max-width: none; margin: auto 0 0; max-height: 92dvh; padding-bottom: env(safe-area-inset-bottom); }

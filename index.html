@@ -15,7 +15,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Vollkorn:wght@600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
 
-<link rel="stylesheet" href="css/estilos.css?v=20261201b">
+<link rel="stylesheet" href="css/estilos.css?v=20261201c">
 </head>
 
 <body>
@@ -35,9 +35,6 @@
       <nav class="nav" aria-label="Principal">
         <a href="#inicio" id="nav-inicio" class="nav-it activo" aria-current="location">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20h-5.5v-6h-5v6H4z"/></svg><span>Inicio</span>
-        </a>
-        <a href="#recomendados" id="nav-recomendados" class="nav-it" hidden>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg><span><span class="txt-largo">Recomendaciones</span><span class="txt-corto">Para ti</span></span>
         </a>
         <a href="#categorias-sec" id="nav-categorias" class="nav-it">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg><span>Categorías</span>
@@ -83,13 +80,6 @@
   </section>
 
   <main id="principal">
-    <section id="recomendados" class="seccion" aria-labelledby="h-rec" hidden>
-      <div class="seccion-cab">
-        <h2 id="h-rec">Recomendaciones para ti</h2>
-        <a href="#cerca" class="ver-todo" id="ver-todo">Ver todos los sitios</a>
-      </div>
-      <ul id="destacados" class="destacados"></ul>
-    </section>
 
     <section id="categorias-sec" class="seccion" aria-labelledby="h-cat">
       <div class="seccion-cab">
@@ -122,6 +112,6 @@
   <dialog id="detalle" aria-labelledby="det-titulo"></dialog>
 
   <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
-  <script src="js/app.js?v=20261201b"></script>
+  <script src="js/app.js?v=20261201c"></script>
 </body>
 </html>
