@@ -33,9 +33,11 @@
     "tipo": "Costera",
     "direccion": "Parque Natural Dunas de Liencres, Piélagos",
     "lat": 43.4561,
-    "lng": -3.9520,
-    "detalles": { "Distancia": "por rellenar", "Dificultad": "por rellenar" },
-    "nota": "Ejemplo: el punto marca el inicio. Enlaza el track con el campo web."
+    "lng": -3.952,
+    "detalles": {
+      "Distancia": "por rellenar",
+      "Dificultad": "por rellenar"
+    }
   },
   {
     "nombre": "Faro del Caballo",

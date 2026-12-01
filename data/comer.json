@@ -22,11 +22,23 @@
     ]
   },
   {
+    "nombre": "Binuka's Burger",
+    "tipo": "Hamburguesas",
+    "direccion": "Calle La Fuente 3, Somo (Ribamontán al Mar)",
+    "lat": 43.45396,
+    "lng": -3.74096,
+    "nota": "Hamburguesas premiadas, a dos minutos de la playa.",
+    "etiquetas": [
+      "Hamburguesas"
+    ]
+  },
+  {
     "nombre": "Cafetería Nubes",
     "tipo": "Pinchos y tortilla",
     "direccion": "Plaza Francisco Perojo Cagigas 12, Solares",
     "lat": 43.38394,
     "lng": -3.73777,
+    "nota": "Mucha variedad de tortillas. Ideal para desayunar.",
     "etiquetas": [
       "Tortilla"
     ]
@@ -37,7 +49,7 @@
     "direccion": "Plaza de Cañadío 5, Santander",
     "lat": 43.46332,
     "lng": -3.80158,
-    "nota": "Para mí, la mejor tortilla.",
+    "nota": "Sin duda, la mejor tortilla de Cantabria.",
     "etiquetas": [
       "Tortilla"
     ]
@@ -48,7 +60,7 @@
     "direccion": "Muelle de Albareda, Santander",
     "lat": 43.46022,
     "lng": -3.80432,
-    "nota": "La cafetería del Centro Botín.",
+    "nota": "Tortilla con vistas al mar.",
     "etiquetas": [
       "Tortilla",
       "Con vistas"
@@ -60,6 +72,7 @@
     "direccion": "Playa de Tagle (El Sable), Suances",
     "lat": 43.42784,
     "lng": -4.09398,
+    "nota": "Picoteo y buen pescado al lado del mar.",
     "etiquetas": [
       "Con vistas"
     ]
@@ -76,13 +89,6 @@
     ]
   },
   {
-    "nombre": "Coventosa",
-    "tipo": "Cocina de montaña",
-    "direccion": "Barrio Asón 26, Arredondo",
-    "lat": 43.23972,
-    "lng": -3.60648
-  },
-  {
     "nombre": "El Baruco",
     "tipo": "Cocina tradicional",
     "direccion": "Barrio La Iglesia, Anero (Ribamontán al Monte)",
@@ -95,8 +101,21 @@
     "direccion": "Calle de la Autonomía 2, Santander",
     "lat": 43.48332,
     "lng": -3.79109,
+    "nota": "Varios locales en la ciudad.",
     "etiquetas": [
       "Tortilla"
+    ]
+  },
+  {
+    "nombre": "El Bulín de la Tasca",
+    "tipo": "Pizzería",
+    "direccion": "Calle Gándara 3, Santander",
+    "lat": 43.46288,
+    "lng": -3.79843,
+    "nota": "Pizza al estilo argentino, con opciones veganas.",
+    "etiquetas": [
+      "Pizza",
+      "Opción vegana"
     ]
   },
   {
@@ -127,18 +146,11 @@
     "direccion": "Calle Ataúlfo Argenta 14, Santander",
     "lat": 43.46209,
     "lng": -3.80427,
-    "nota": "Tortilla de patata. También se puede encargar entera para llevar.",
+    "nota": "Tortillas de sabores originales.",
     "etiquetas": [
       "Tortilla"
     ],
     "web": "https://diluvio.es/"
-  },
-  {
-    "nombre": "El Pozo",
-    "tipo": "Cocina tradicional",
-    "direccion": "Calle Inés Diego del Noval 60, Cueto (Santander)",
-    "lat": 43.48366,
-    "lng": -3.79982
   },
   {
     "nombre": "El Remedio",
@@ -156,8 +168,20 @@
     "direccion": "Calle Santa Lucía, Santander",
     "lat": 43.46432,
     "lng": -3.79944,
+    "nota": "Hay que probar sus patatas bravas.",
     "etiquetas": [
       "Tortilla"
+    ]
+  },
+  {
+    "nombre": "Eleonora",
+    "tipo": "Pizzería",
+    "direccion": "Calle Ataúlfo Argenta 70, Santander",
+    "lat": 43.46269,
+    "lng": -3.79806,
+    "nota": "Pizza napolitana.",
+    "etiquetas": [
+      "Pizza"
     ]
   },
   {
@@ -165,7 +189,19 @@
     "tipo": "Café y repostería",
     "direccion": "Calle Cascabel 137, Gornazo (Miengo)",
     "lat": 43.40981,
-    "lng": -3.98787
+    "lng": -3.98787,
+    "nota": "Una merienda en un sitio especial."
+  },
+  {
+    "nombre": "La Befana",
+    "tipo": "Pizzería",
+    "direccion": "Calle Los Tilos 1, Solares",
+    "lat": 43.38334,
+    "lng": -3.74026,
+    "nota": "Pizzas y pastas caseras.",
+    "etiquetas": [
+      "Pizza"
+    ]
   },
   {
     "nombre": "La Mar",
@@ -173,7 +209,6 @@
     "direccion": "Calle Peña Herbosa, Santander",
     "lat": 43.46347,
     "lng": -3.79911,
-    "nota": "Ostras.",
     "etiquetas": [
       "Vermut",
       "Ostras"
@@ -184,14 +219,8 @@
     "tipo": "Café y repostería",
     "direccion": "Barrio Monasterio 61, Ruente",
     "lat": 43.26105,
-    "lng": -4.26421
-  },
-  {
-    "nombre": "La Prensa",
-    "tipo": "Cocina tradicional",
-    "direccion": "Barrio La Torre 86, Monte (Santander)",
-    "lat": 43.47001,
-    "lng": -3.82452
+    "lng": -4.26421,
+    "nota": "Meriendas espectaculares en un sitio único."
   },
   {
     "nombre": "La Tertulia",
@@ -199,6 +228,7 @@
     "direccion": "Calle La Pereda 8A, Santander",
     "lat": 43.48113,
     "lng": -3.7969,
+    "nota": "Top 3.",
     "etiquetas": [
       "Tortilla"
     ]
@@ -209,19 +239,8 @@
     "direccion": "Calle Corbán 12, San Román de la Llanilla (Santander)",
     "lat": 43.46613,
     "lng": -3.86781,
-    "nota": "Rabas.",
     "etiquetas": [
       "Rabas"
-    ]
-  },
-  {
-    "nombre": "Las Olas",
-    "tipo": "Cocina tradicional",
-    "direccion": "Barrio Corbanera 98, La Maruca (Santander)",
-    "lat": 43.4781,
-    "lng": -3.83689,
-    "etiquetas": [
-      "Con vistas"
     ]
   },
   {
@@ -247,16 +266,31 @@
     "tipo": "Cocina tradicional",
     "direccion": "Paseo Pereda 4, Santoña",
     "lat": 43.43906,
-    "lng": -3.44664
+    "lng": -3.44664,
+    "nota": "Pescado"
   },
   {
-    "nombre": "Posada del Mar",
-    "tipo": "Vermut y aperitivo",
-    "direccion": "Calle Castelar 19, Santander",
-    "lat": 43.46315,
-    "lng": -3.79381,
+    "nombre": "Pepillo's Pizza",
+    "tipo": "Pizzería",
+    "direccion": "Barrio Baranda 2, Escalante",
+    "lat": 43.44751,
+    "lng": -3.53379,
+    "nota": "Pizzería en una furgoneta, en un jardín rodeado de campo. Mejor pedir antes por teléfono.",
     "etiquetas": [
-      "Vermut"
+      "Pizza",
+      "Para llevar"
+    ]
+  },
+  {
+    "nombre": "Primera Vaca",
+    "tipo": "Pizzería",
+    "direccion": "Barrio Suesa, Suesa (Ribamontán al Mar)",
+    "lat": 43.44024,
+    "lng": -3.7156,
+    "nota": "Pizzas deluxe",
+    "etiquetas": [
+      "Pizza",
+      "Horno de leña"
     ]
   },
   {
@@ -265,27 +299,22 @@
     "direccion": "Calle Peña Herbosa 17, Santander",
     "lat": 43.46355,
     "lng": -3.79833,
-    "nota": "Vermut y rabas.",
+    "nota": "El mejor vermut y gildas de escándalo.",
     "etiquetas": [
       "Vermut",
       "Rabas"
     ]
   },
   {
-    "nombre": "Sunset Gastronomía",
-    "tipo": "Cocina tradicional",
-    "direccion": "Avenida Francisco Giner de los Ríos, San Vicente de la Barquera",
-    "lat": 43.38586,
-    "lng": -4.38673,
+    "nombre": "The Surfer's Burger",
+    "tipo": "Hamburguesas",
+    "direccion": "Calle Isla de Mouro 4, Somo (Ribamontán al Mar)",
+    "lat": 43.45437,
+    "lng": -3.74326,
+    "nota": "Tipo smash.",
     "etiquetas": [
-      "Con vistas"
+      "Hamburguesas",
+      "Smash"
     ]
-  },
-  {
-    "nombre": "Wabi Sabi",
-    "tipo": "Café y repostería",
-    "direccion": "Calle San Celedonio 43, Santander",
-    "lat": 43.46487,
-    "lng": -3.80571
   }
 ]
