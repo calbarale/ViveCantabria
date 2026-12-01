@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ViveCantabria</title>
+<meta name="description" content="Descubre los mejores sitios de Cantabria cerca de ti: restaurantes, miradores, rutas, pueblos y playas.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#f7f1e3">
+
+<link rel="preconnect" href="https://unpkg.com">
+<link rel="preconnect" href="https://tile.openstreetmap.org">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vollkorn:wght@600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+
+<link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+  <a class="saltar" href="#cerca">Saltar a los sitios</a>
+
+  <header class="barra">
+    <div class="barra-in">
+      <a class="marca" href="#inicio" aria-label="ViveCantabria, ir al inicio">
+        <svg viewBox="0 0 64 64" aria-hidden="true">
+          <path class="logo-pin" d="M32 4C20.4 4 11 13.2 11 24.6 11 39.8 32 60 32 60s21-20.2 21-35.4C53 13.2 43.6 4 32 4z"/>
+          <circle class="logo-sol-fondo" cx="32" cy="25" r="14"/>
+          <circle class="logo-sol" cx="32" cy="21.5" r="5"/>
+          <path class="logo-ola" d="M20.5 30c3-3 5-3 8 0s5 3 8 0 5-3 7 0" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+        </svg>
+        <h1 translate="no">Vive<span>Cantabria</span></h1>
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <a href="#inicio" id="nav-inicio" class="nav-it activo" aria-current="location">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20h-5.5v-6h-5v6H4z"/></svg><span>Inicio</span>
+        </a>
+        <a href="#recomendados" id="nav-recomendados" class="nav-it" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg><span><span class="txt-largo">Recomendaciones</span><span class="txt-corto">Para ti</span></span>
+        </a>
+        <a href="#categorias-sec" id="nav-categorias" class="nav-it">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg><span>Categorías</span>
+        </a>
+        <a href="#cerca" id="nav-mapa" class="nav-it">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Mapa</span>
+        </a>
+        <button type="button" id="nav-guardados" class="nav-it" aria-pressed="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5s-8-5-8-10.7A4.6 4.6 0 0 1 12 7a4.6 4.6 0 0 1 8 2.8c0 5.7-8 10.7-8 10.7z"/></svg>
+          <span>Guardados<span id="n-guardados" class="cuenta"></span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <noscript><p class="sin-js">Esta guía necesita JavaScript para cargar los sitios y el mapa.</p></noscript>
+
+  <section class="hero" id="inicio" aria-label="Buscar sitios">
+    <div class="hero-in">
+      <p class="lema">Descubre los mejores sitios de Cantabria cerca de ti</p>
+
+      <form id="form-busqueda" class="buscador" role="search">
+        <label class="etq-campo" for="direccion">Pueblo, calle o sitio</label>
+        <div class="campo-fila">
+          <div class="campo-busqueda">
+            <svg class="lupa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+            <input id="direccion" type="search" name="lugar" placeholder="Busca un pueblo o sitio…" autocomplete="off"
+                   role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="sugerencias" aria-haspopup="listbox">
+            <ul id="sugerencias" class="sugerencias" role="listbox" aria-label="Sugerencias" hidden></ul>
+            <p id="sug-estado" class="sr" role="status" aria-live="polite"></p>
+          </div>
+          <button type="submit" id="btn-buscar" class="btn-buscar">Buscar</button>
+        </div>
+        <div class="buscador-pie">
+          <button type="button" id="btn-ubicacion" class="pildora">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5 4.6 20.4 12 16.6l7.4 3.8z"/></svg>
+            Usar mi ubicación
+          </button>
+          <p id="estado" class="estado" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <main id="principal">
+    <section id="recomendados" class="seccion" aria-labelledby="h-rec" hidden>
+      <div class="seccion-cab">
+        <h2 id="h-rec">Recomendaciones para ti</h2>
+        <a href="#cerca" class="ver-todo" id="ver-todo">Ver todos los sitios</a>
+      </div>
+      <ul id="destacados" class="destacados"></ul>
+    </section>
+
+    <section id="categorias-sec" class="seccion" aria-labelledby="h-cat">
+      <div class="seccion-cab">
+        <h2 id="h-cat">Explora por categoría</h2>
+      </div>
+      <div id="categorias" class="categorias" role="group" aria-label="Categorías"></div>
+      <div id="filtros-tipo" class="filtros-tipo" role="group" aria-label="Filtrar por tipo" hidden></div>
+    </section>
+
+    <section id="cerca" class="seccion" aria-labelledby="h-cerca">
+      <div class="seccion-cab">
+        <h2 id="h-cerca">Cerca de ti</h2>
+      </div>
+      <p id="resumen" class="resumen" aria-live="polite"></p>
+
+      <div class="cerca-grid">
+        <ol id="lista" class="lista"></ol>
+
+        <div class="mapa-wrap">
+          <label class="chip-radio">
+            <span class="sr">Distancia máxima</span>
+            <select id="radio" disabled></select>
+          </label>
+          <div id="mapa" role="region" aria-label="Mapa de sitios"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="detalle" aria-labelledby="det-titulo"></dialog>
+
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
