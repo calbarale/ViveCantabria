@@ -117,6 +117,18 @@
     ]
   },
   {
+    "nombre": "Dar Leña",
+    "tipos": [
+      "Pizzería"
+    ],
+    "direccion": "Barrio Loredo-Galizano, Galizano (Ribamontán al Mar)",
+    "lat": 43.46984,
+    "lng": -3.68421,
+    "etiquetas": [
+      "Pizza"
+    ]
+  },
+  {
     "nombre": "El Baruco",
     "tipos": [
       "Cocina tradicional"
