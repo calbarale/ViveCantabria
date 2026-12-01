@@ -116,7 +116,9 @@ function alternarGuardado(s) {
   if (soloGuardados) pintar();
 }
 
-// ---------- Mapa (MapLibre: permite girar el mapa y orientarlo al norte) ----------
+// ---------- Mapa (MapLibre, siempre con el norte arriba) ----------
+// Los mapas de OpenStreetMap son imágenes con los nombres ya dibujados: si el mapa
+// girase, los textos girarían con él. Por eso no se permite girarlo.
 const mapa = new maplibregl.Map({
   container: 'mapa',
   style: {
@@ -139,6 +141,7 @@ const mapa = new maplibregl.Map({
   maxPitch: 0,
   pitchWithRotate: false,
   touchPitch: false,
+  dragRotate: false,
   attributionControl: { compact: true },
   locale: {
     'NavigationControl.ResetBearing': 'Orientar al norte',
@@ -166,8 +169,12 @@ const ajustarGestos = () => {
 ajustarGestos();
 tactil.addEventListener('change', ajustarGestos);
 
-// Brújula (gira con el mapa; al pulsarla se orienta al norte) y zoom
-mapa.addControl(new maplibregl.NavigationControl({ showCompass: true, showZoom: true, visualizePitch: false }), 'top-right');
+// Sin giro con dos dedos ni con el teclado (Mayús + flechas)
+mapa.touchZoomRotate.disableRotation();
+mapa.keyboard.disableRotation();
+
+// Botones de zoom (sin brújula: el mapa no gira)
+mapa.addControl(new maplibregl.NavigationControl({ showCompass: false, showZoom: true }), 'top-right');
 
 // Botón "Ir a mi ubicación" (abajo a la derecha)
 class ControlUbicacion {
