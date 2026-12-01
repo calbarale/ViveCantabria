@@ -12,7 +12,8 @@
       "Con vistas",
       "Brunch"
     ],
-    "web": "https://www.instagram.com/avrilerestaurante/"
+    "web": "https://www.instagram.com/avrilerestaurante/",
+    "telefono": "942 517 480"
   },
   {
     "nombre": "Bar del Puerto",
@@ -25,7 +26,8 @@
     "etiquetas": [
       "Vermut"
     ],
-    "web": "https://bardelpuerto.com/"
+    "web": "https://bardelpuerto.com/",
+    "telefono": "942 213 001"
   },
   {
     "nombre": "Binuka's Burger",
@@ -52,7 +54,8 @@
     "etiquetas": [
       "Hamburguesas"
     ],
-    "web": "https://bocaburger.es/"
+    "web": "https://bocaburger.es/",
+    "telefono": "722 441 152"
   },
   {
     "nombre": "Cafetería Nubes",
@@ -79,7 +82,8 @@
     "etiquetas": [
       "Tortilla"
     ],
-    "web": "https://grupocanadio.com/canadio/"
+    "web": "https://grupocanadio.com/canadio/",
+    "telefono": "942 314 149"
   },
   {
     "nombre": "Centro Botín",
@@ -94,7 +98,8 @@
       "Tortilla",
       "Con vistas"
     ],
-    "web": "https://www.centrobotin.org/cafe-centro-botin/"
+    "web": "https://www.centrobotin.org/cafe-centro-botin/",
+    "telefono": "942 047 150"
   },
   {
     "nombre": "Chiringuito de la playa de Tagle",
@@ -145,7 +150,8 @@
     "direccion": "Barrio La Iglesia, Anero (Ribamontán al Monte)",
     "lat": 43.39744,
     "lng": -3.65276,
-    "web": "https://elbarucodeanero.com/"
+    "web": "https://elbarucodeanero.com/",
+    "telefono": "613 019 012"
   },
   {
     "nombre": "El Bodi",
@@ -174,7 +180,8 @@
       "Pizza",
       "Opción vegana"
     ],
-    "web": "https://www.instagram.com/elbulindelatasca/"
+    "web": "https://www.instagram.com/elbulindelatasca/",
+    "telefono": "942 360 756"
   },
   {
     "nombre": "El Caserío",
@@ -188,7 +195,8 @@
     "etiquetas": [
       "Rabas"
     ],
-    "web": "https://caserio.com/"
+    "web": "https://caserio.com/",
+    "telefono": "942 810 575"
   },
   {
     "nombre": "El Cazurro",
@@ -216,7 +224,8 @@
     "etiquetas": [
       "Tortilla"
     ],
-    "web": "https://diluvio.es/"
+    "web": "https://diluvio.es/",
+    "telefono": "942 218 563"
   },
   {
     "nombre": "El Remedio",
@@ -229,7 +238,8 @@
     "etiquetas": [
       "Con vistas"
     ],
-    "web": "https://restauranteelremedio.com/"
+    "web": "https://restauranteelremedio.com/",
+    "telefono": "942 107 813"
   },
   {
     "nombre": "El Sol",
@@ -257,7 +267,8 @@
     "etiquetas": [
       "Pizza"
     ],
-    "web": "https://www.instagram.com/eleonorapizzas/"
+    "web": "https://www.instagram.com/eleonorapizzas/",
+    "telefono": "942 417 233"
   },
   {
     "nombre": "Fusta & Cebada",
@@ -268,7 +279,8 @@
     "lat": 43.40981,
     "lng": -3.98787,
     "nota": "Una merienda en un sitio especial.",
-    "web": "https://www.facebook.com/fustaycebada/"
+    "web": "https://www.facebook.com/fustaycebada/",
+    "telefono": "648 773 079"
   },
   {
     "nombre": "La Befana",
@@ -282,7 +294,8 @@
     "etiquetas": [
       "Pizza"
     ],
-    "web": "https://www.instagram.com/labefana_solares/"
+    "web": "https://www.instagram.com/labefana_solares/",
+    "telefono": "617 984 863"
   },
   {
     "nombre": "La Cantina de Fontibre",
@@ -296,7 +309,8 @@
     "etiquetas": [
       "Opción vegana"
     ],
-    "web": "https://www.instagram.com/lacantinadefontibre/"
+    "web": "https://www.instagram.com/lacantinadefontibre/",
+    "telefono": "942 745 733"
   },
   {
     "nombre": "La Mar",
@@ -321,7 +335,8 @@
     "lat": 43.26105,
     "lng": -4.26421,
     "nota": "Meriendas espectaculares en un sitio único.",
-    "web": "https://www.laocaeneloceano.com/"
+    "web": "https://www.laocaeneloceano.com/",
+    "telefono": "942 122 365"
   },
   {
     "nombre": "La Terrazuca de Gerra",
@@ -349,7 +364,8 @@
     "etiquetas": [
       "Tortilla"
     ],
-    "web": "https://latertuliasantander.es/"
+    "web": "https://latertuliasantander.es/",
+    "telefono": "942 551 241"
   },
   {
     "nombre": "La Tucho",
@@ -362,7 +378,8 @@
     "etiquetas": [
       "Rabas"
     ],
-    "web": "https://www.instagram.com/latuchosantander/"
+    "web": "https://www.instagram.com/latuchosantander/",
+    "telefono": "942 336 177"
   },
   {
     "nombre": "Los Pasiegos de Diego",
@@ -377,7 +394,8 @@
       "Hamburguesas",
       "Sobaos y quesadas"
     ],
-    "web": "https://sobaoscantabria.es/"
+    "web": "https://sobaoscantabria.es/",
+    "telefono": "942 525 962"
   },
   {
     "nombre": "Mercado del Este",
@@ -405,7 +423,8 @@
     "etiquetas": [
       "Cachopo"
     ],
-    "web": "https://www.dospozos.es/"
+    "web": "https://www.dospozos.es/",
+    "telefono": "942 580 800"
   },
   {
     "nombre": "Núvola",
@@ -430,7 +449,8 @@
     "direccion": "Barrio La Plaza 2, Hoznayo (Entrambasaguas)",
     "lat": 43.38872,
     "lng": -3.70083,
-    "web": "https://www.palaciodelosacevedo.com/"
+    "web": "https://www.palaciodelosacevedo.com/",
+    "telefono": "942 502 580"
   },
   {
     "nombre": "Pascual \"El Chili\"",
@@ -441,7 +461,8 @@
     "lat": 43.43906,
     "lng": -3.44664,
     "nota": "Pescado",
-    "web": "https://www.instagram.com/restaurantepascual/"
+    "web": "https://www.instagram.com/restaurantepascual/",
+    "telefono": "942 671 266"
   },
   {
     "nombre": "Pastelería Hojaldrería Cristina",
@@ -486,7 +507,8 @@
       "Pizza",
       "Horno de leña"
     ],
-    "web": "https://restauranteprimeravaca.com/"
+    "web": "https://restauranteprimeravaca.com/",
+    "telefono": "942 504 130"
   },
   {
     "nombre": "Solórzano",
@@ -501,7 +523,8 @@
       "Vermut",
       "Rabas"
     ],
-    "web": "https://barsolorzano.com/"
+    "web": "https://barsolorzano.com/",
+    "telefono": "942 222 724"
   },
   {
     "nombre": "The Surfer's Burger",

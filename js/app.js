@@ -450,10 +450,21 @@ function textoWeb(url) {
   return 'Web';
 }
 
+// Teléfono: solo cifras (y + inicial) para el enlace tel:, que en el móvil abre
+// la app de teléfono con el número ya marcado. Los de 9 cifras llevan +34.
+function telefonoDe(r) {
+  const t = String(r.telefono || '').replace(/[^\d+]/g, '');
+  if (!/^\+?\d{9,15}$/.test(t)) return null;
+  const enlace = t.startsWith('+') ? t : (t.length === 9 ? '+34' + t : t);
+  const visible = t.length === 9 ? t.replace(/(\d{3})(\d{3})(\d{3})/, '$1 $2 $3') : String(r.telefono).trim();
+  return { enlace, visible };
+}
+
 function abrirDetalle(s) {
   const r = s.r;
   const f = urlSegura(r.foto);
   const web = urlSegura(r.web);
+  const tel = telefonoDe(r);
   const esRuta = r.categoria === 'Rutas';
   const det = r.detalles && typeof r.detalles === 'object' ? Object.entries(r.detalles) : [];
 
@@ -467,12 +478,14 @@ function abrirDetalle(s) {
       </div>
       <p class="meta">${lineaCategoria(r)}${s.dist != null ? distMeta(s) : ''}</p>
       ${r.direccion ? `<p class="dir">${esc(r.direccion)}</p>` : ''}
+      ${tel ? `<p class="dir">Teléfono: <a href="tel:${esc(tel.enlace)}">${esc(tel.visible)}</a></p>` : ''}
       ${etiquetasHtml(r)}
       ${r.nota ? `<p>${esc(r.nota)}</p>` : ''}
       ${det.length ? `<dl class="det-lista">${det.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>` : ''}
       <div class="det-acciones">
         <a class="btn-prim" href="${urlVer(r)}" target="_blank" rel="noopener">Ver en Google Maps</a>
         <a class="btn-sec" href="${urlRuta(r)}" target="_blank" rel="noopener">${esRuta ? 'Cómo llegar al inicio' : 'Cómo llegar'}</a>
+        ${tel ? `<a class="btn-sec" href="tel:${esc(tel.enlace)}">Llamar</a>` : ''}
         ${web ? `<a class="btn-sec" href="${esc(web)}" target="_blank" rel="noopener">${esRuta ? 'Ver ruta' : textoWeb(web)}</a>` : ''}
       </div>
       <div class="det-otras">
