@@ -7,7 +7,8 @@ const CATEGORIAS = [
   { nombre: 'Miradores', archivo: 'data/miradores.json', color: 'var(--color-cat-miradores)', icono: 'miradores' },
   { nombre: 'Rutas',     archivo: 'data/rutas.json',     color: 'var(--color-cat-rutas)', icono: 'rutas' },
   { nombre: 'Pueblos',   archivo: 'data/pueblos.json',   color: 'var(--color-cat-pueblos)', icono: 'pueblos' },
-  { nombre: 'Playas',    archivo: 'data/playas.json',    color: 'var(--color-cat-playas)', icono: 'playas' }
+  { nombre: 'Playas',    archivo: 'data/playas.json',    color: 'var(--color-cat-playas)', icono: 'playas' },
+  { nombre: 'Ocio',      archivo: 'data/ocio.json',      color: 'var(--color-cat-ocio)', icono: 'ocio' }
 ];
 // Iconos de categoría (mismo trazo que los de la navegación). Se dimensionan con font-size.
 const ICONOS = {
@@ -16,6 +17,7 @@ const ICONOS = {
   rutas: '<path d="m2.5 20 6.5-11 4 6.5 2.5-3.5 6 8z"/><path d="m9 9 1.6 2.6"/>',
   pueblos: '<path d="M3 21V11l5-4 5 4v10M13 21v-7.5l4-3 4 3V21M1.5 21h21M6.5 21v-4h3v4"/>',
   playas: '<path d="M4 12a8 8 0 0 1 16 0zM12 12v6.5"/><path d="M2.5 21c1.6 0 1.6-1 3.2-1s1.6 1 3.2 1 1.6-1 3.2-1 1.6 1 3.2 1 1.6-1 3.2-1 1.6 1 3.2 1"/>',
+  ocio: '<path d="M3 8.5V6h18v2.5a2.5 2.5 0 0 0 0 5V18H3v-4.5a2.5 2.5 0 0 0 0-5z"/><path d="M14.5 6v2M14.5 11v2M14.5 16v2"/>',
   todos: '<circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/>',
   sitio: '<path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>'
 };
