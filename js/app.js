@@ -116,24 +116,12 @@ function alternarGuardado(s) {
   if (soloGuardados) pintar();
 }
 
-// ---------- Mapa (MapLibre, siempre con el norte arriba) ----------
-// Los mapas de OpenStreetMap son imágenes con los nombres ya dibujados: si el mapa
-// girase, los textos girarían con él. Por eso no se permite girarlo.
+// ---------- Mapa (MapLibre, mapa vectorial de OpenFreeMap) ----------
+// Es un mapa vectorial: los nombres se dibujan aparte, así que al girar el mapa
+// siguen leyéndose derechos. Gratis y sin clave, con datos de OpenStreetMap.
 const mapa = new maplibregl.Map({
   container: 'mapa',
-  style: {
-    version: 8,
-    sources: {
-      osm: {
-        type: 'raster',
-        tiles: ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'],
-        tileSize: 256,
-        maxzoom: 19,
-        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
-      }
-    },
-    layers: [{ id: 'osm', type: 'raster', source: 'osm' }]
-  },
+  style: 'https://tiles.openfreemap.org/styles/liberty',
   center: [-4.0, 43.2],
   zoom: 8,
   minZoom: 5,
@@ -141,7 +129,6 @@ const mapa = new maplibregl.Map({
   maxPitch: 0,
   pitchWithRotate: false,
   touchPitch: false,
-  dragRotate: false,
   attributionControl: { compact: true },
   locale: {
     'NavigationControl.ResetBearing': 'Orientar al norte',
@@ -169,12 +156,11 @@ const ajustarGestos = () => {
 ajustarGestos();
 tactil.addEventListener('change', ajustarGestos);
 
-// Sin giro con dos dedos ni con el teclado (Mayús + flechas)
-mapa.touchZoomRotate.disableRotation();
-mapa.keyboard.disableRotation();
+// Créditos del mapa plegados en la "i", para que no tapen el mapa en el móvil
+mapa.once('load', () => $('.maplibregl-ctrl-attrib')?.classList.remove('maplibregl-compact-show'));
 
-// Botones de zoom (sin brújula: el mapa no gira)
-mapa.addControl(new maplibregl.NavigationControl({ showCompass: false, showZoom: true }), 'top-right');
+// Botones de zoom y brújula (al pulsarla, el mapa vuelve a mirar al norte)
+mapa.addControl(new maplibregl.NavigationControl({ showCompass: true, showZoom: true }), 'top-right');
 
 // Botón "Ir a mi ubicación" (abajo a la derecha)
 class ControlUbicacion {
