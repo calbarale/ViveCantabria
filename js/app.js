@@ -414,11 +414,12 @@ function crearMarcador(s) {
 // ---------- Ficha de detalle ----------
 const dlg = $('#detalle');
 
-// Texto del botón según adónde lleva el enlace del sitio
-function textoWeb(url) {
-  if (/instagram\.com/i.test(url)) return 'Instagram';
-  if (/facebook\.com/i.test(url)) return 'Facebook';
-  return 'Web';
+// Nombre de la red social según el enlace
+const REDES = [[/instagram\.com/i, 'Instagram'], [/(facebook|fb)\.com/i, 'Facebook'],
+  [/tiktok\.com/i, 'TikTok'], [/youtube\.com/i, 'YouTube'], [/(twitter|\/\/(www\.)?x)\.com/i, 'X']];
+function nombreRed(url) {
+  const r = REDES.find(([re]) => re.test(url));
+  return r ? r[1] : 'Redes';
 }
 
 // Teléfono: solo cifras (y + inicial) para el enlace tel:, que en el móvil abre
@@ -434,7 +435,11 @@ function telefonoDe(r) {
 function abrirDetalle(s) {
   const r = s.r;
   const f = urlSegura(r.foto);
-  const web = urlSegura(r.web);
+  // Un Instagram o Facebook que venga en web se muestra como red social
+  const esRed = (u) => REDES.some(([re]) => re.test(u));
+  const enlaces = [r.web, ...(Array.isArray(r.redes) ? r.redes : [])].map(urlSegura).filter(Boolean);
+  const web = enlaces[0] === urlSegura(r.web) && !esRed(enlaces[0]) ? enlaces[0] : null;
+  const redes = [...new Set(enlaces.filter(esRed))];
   const tel = telefonoDe(r);
   const esRuta = r.categoria === 'Rutas';
   const det = r.detalles && typeof r.detalles === 'object' ? Object.entries(r.detalles) : [];
@@ -457,7 +462,8 @@ function abrirDetalle(s) {
         <a class="btn-prim" href="${urlVer(r)}" target="_blank" rel="noopener">Ver en Google Maps</a>
         <a class="btn-sec" href="${urlRuta(r)}" target="_blank" rel="noopener">${esRuta ? 'Cómo llegar al inicio' : 'Cómo llegar'}</a>
         ${tel ? `<a class="btn-sec" href="tel:${esc(tel.enlace)}">Llamar</a>` : ''}
-        ${web ? `<a class="btn-sec" href="${esc(web)}" target="_blank" rel="noopener">${esRuta ? 'Ver ruta' : textoWeb(web)}</a>` : ''}
+        ${web ? `<a class="btn-sec" href="${esc(web)}" target="_blank" rel="noopener">${esRuta ? 'Ver ruta' : 'Web'}</a>` : ''}
+        ${redes.map((u) => `<a class="btn-sec" href="${esc(u)}" target="_blank" rel="noopener">${nombreRed(u)}</a>`).join('')}
       </div>
       <div class="det-otras">
         <button type="button" class="enlace" data-mapa="${s.i}">Ver en el mapa</button>

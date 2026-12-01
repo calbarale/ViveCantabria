@@ -12,7 +12,9 @@
       "Con vistas",
       "Brunch"
     ],
-    "web": "https://www.instagram.com/avrilerestaurante/",
+    "redes": [
+      "https://www.instagram.com/avrilerestaurante/"
+    ],
     "telefono": "942 517 480"
   },
   {
@@ -41,7 +43,9 @@
     "etiquetas": [
       "Hamburguesas"
     ],
-    "web": "https://www.instagram.com/binukasburger/"
+    "redes": [
+      "https://www.instagram.com/binukasburger/"
+    ]
   },
   {
     "nombre": "Boca Burger",
@@ -113,7 +117,9 @@
     "etiquetas": [
       "Con vistas"
     ],
-    "web": "https://www.instagram.com/chiringuitoelsable/"
+    "redes": [
+      "https://www.instagram.com/chiringuitoelsable/"
+    ]
   },
   {
     "nombre": "Chiringuito de Los Locos",
@@ -127,7 +133,9 @@
     "etiquetas": [
       "Con vistas"
     ],
-    "web": "https://www.instagram.com/chiringuitoloslocos/"
+    "redes": [
+      "https://www.instagram.com/chiringuitoloslocos/"
+    ]
   },
   {
     "nombre": "Dar Leña",
@@ -180,7 +188,9 @@
       "Pizza",
       "Opción vegana"
     ],
-    "web": "https://www.instagram.com/elbulindelatasca/",
+    "redes": [
+      "https://www.instagram.com/elbulindelatasca/"
+    ],
     "telefono": "942 360 756"
   },
   {
@@ -210,7 +220,9 @@
     "etiquetas": [
       "Con vistas"
     ],
-    "web": "https://www.facebook.com/elcazurro.barrestaurante/"
+    "redes": [
+      "https://www.facebook.com/elcazurro.barrestaurante/"
+    ]
   },
   {
     "nombre": "El Diluvio",
@@ -253,7 +265,9 @@
     "etiquetas": [
       "Tortilla"
     ],
-    "web": "https://www.instagram.com/elsolsantander/"
+    "redes": [
+      "https://www.instagram.com/elsolsantander/"
+    ]
   },
   {
     "nombre": "Eleonora",
@@ -267,7 +281,9 @@
     "etiquetas": [
       "Pizza"
     ],
-    "web": "https://www.instagram.com/eleonorapizzas/",
+    "redes": [
+      "https://www.instagram.com/eleonorapizzas/"
+    ],
     "telefono": "942 417 233"
   },
   {
@@ -279,7 +295,9 @@
     "lat": 43.40981,
     "lng": -3.98787,
     "nota": "Una merienda en un sitio especial.",
-    "web": "https://www.facebook.com/fustaycebada/",
+    "redes": [
+      "https://www.facebook.com/fustaycebada/"
+    ],
     "telefono": "648 773 079"
   },
   {
@@ -294,7 +312,9 @@
     "etiquetas": [
       "Pizza"
     ],
-    "web": "https://www.instagram.com/labefana_solares/",
+    "redes": [
+      "https://www.instagram.com/labefana_solares/"
+    ],
     "telefono": "617 984 863"
   },
   {
@@ -309,7 +329,9 @@
     "etiquetas": [
       "Opción vegana"
     ],
-    "web": "https://www.instagram.com/lacantinadefontibre/",
+    "redes": [
+      "https://www.instagram.com/lacantinadefontibre/"
+    ],
     "telefono": "942 745 733"
   },
   {
@@ -324,7 +346,9 @@
       "Vermut",
       "Ostras"
     ],
-    "web": "https://www.instagram.com/lamar_oysters/"
+    "redes": [
+      "https://www.instagram.com/lamar_oysters/"
+    ]
   },
   {
     "nombre": "La Oca en el Océano",
@@ -350,7 +374,9 @@
     "etiquetas": [
       "Con vistas"
     ],
-    "web": "https://www.instagram.com/laterrazucadegerra/"
+    "redes": [
+      "https://www.instagram.com/laterrazucadegerra/"
+    ]
   },
   {
     "nombre": "La Tertulia",
@@ -378,7 +404,9 @@
     "etiquetas": [
       "Rabas"
     ],
-    "web": "https://www.instagram.com/latuchosantander/",
+    "redes": [
+      "https://www.instagram.com/latuchosantander/"
+    ],
     "telefono": "942 336 177"
   },
   {
@@ -440,7 +468,9 @@
       "Pizza",
       "Para llevar"
     ],
-    "web": "https://www.instagram.com/nuvolaloredo/"
+    "redes": [
+      "https://www.instagram.com/nuvolaloredo/"
+    ]
   },
   {
     "nombre": "Palacio de los Acevedo",
@@ -462,7 +492,9 @@
     "lat": 43.43906,
     "lng": -3.44664,
     "nota": "Pescado",
-    "web": "https://www.instagram.com/restaurantepascual/",
+    "redes": [
+      "https://www.instagram.com/restaurantepascual/"
+    ],
     "telefono": "942 671 266"
   },
   {
@@ -478,7 +510,9 @@
       "Para llevar",
       "Hojaldre"
     ],
-    "web": "https://www.instagram.com/cristinahojaldreria/"
+    "redes": [
+      "https://www.instagram.com/cristinahojaldreria/"
+    ]
   },
   {
     "nombre": "Pepillo's Pizza",
@@ -493,7 +527,9 @@
       "Pizza",
       "Para llevar"
     ],
-    "web": "https://www.instagram.com/pepillospizza/"
+    "redes": [
+      "https://www.instagram.com/pepillospizza/"
+    ]
   },
   {
     "nombre": "Primera Vaca",
