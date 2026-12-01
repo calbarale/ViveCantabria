@@ -1,7 +1,9 @@
 [
   {
     "nombre": "Avrile",
-    "tipo": "Brunch",
+    "tipos": [
+      "Brunch"
+    ],
     "direccion": "Calle Abra del Pas, Mogro (Miengo)",
     "lat": 43.44085,
     "lng": -3.96128,
@@ -13,7 +15,9 @@
   },
   {
     "nombre": "Bar del Puerto",
-    "tipo": "Vermut y aperitivo",
+    "tipos": [
+      "Vermut y aperitivo"
+    ],
     "direccion": "Calle Peña Herbosa, Santander",
     "lat": 43.46357,
     "lng": -3.79694,
@@ -23,7 +27,9 @@
   },
   {
     "nombre": "Binuka's Burger",
-    "tipo": "Hamburguesas",
+    "tipos": [
+      "Hamburguesas"
+    ],
     "direccion": "Calle La Fuente 3, Somo (Ribamontán al Mar)",
     "lat": 43.45396,
     "lng": -3.74096,
@@ -34,7 +40,9 @@
   },
   {
     "nombre": "Cafetería Nubes",
-    "tipo": "Pinchos y tortilla",
+    "tipos": [
+      "Pinchos y tortilla"
+    ],
     "direccion": "Plaza Francisco Perojo Cagigas 12, Solares",
     "lat": 43.38394,
     "lng": -3.73777,
@@ -45,7 +53,9 @@
   },
   {
     "nombre": "Cañadío",
-    "tipo": "Pinchos y tortilla",
+    "tipos": [
+      "Pinchos y tortilla"
+    ],
     "direccion": "Plaza de Cañadío 5, Santander",
     "lat": 43.46332,
     "lng": -3.80158,
@@ -56,7 +66,9 @@
   },
   {
     "nombre": "Centro Botín",
-    "tipo": "Pinchos y tortilla",
+    "tipos": [
+      "Pinchos y tortilla"
+    ],
     "direccion": "Muelle de Albareda, Santander",
     "lat": 43.46022,
     "lng": -3.80432,
@@ -68,7 +80,9 @@
   },
   {
     "nombre": "Chiringuito de la playa de Tagle",
-    "tipo": "Chiringuito",
+    "tipos": [
+      "Chiringuito"
+    ],
     "direccion": "Playa de Tagle (El Sable), Suances",
     "lat": 43.42784,
     "lng": -4.09398,
@@ -79,7 +93,9 @@
   },
   {
     "nombre": "Chiringuito de Los Locos",
-    "tipo": "Chiringuito",
+    "tipos": [
+      "Chiringuito"
+    ],
     "direccion": "Calle Los Locos, Suances",
     "lat": 43.44053,
     "lng": -4.04605,
@@ -90,14 +106,18 @@
   },
   {
     "nombre": "El Baruco",
-    "tipo": "Cocina tradicional",
+    "tipos": [
+      "Cocina tradicional"
+    ],
     "direccion": "Barrio La Iglesia, Anero (Ribamontán al Monte)",
     "lat": 43.39744,
     "lng": -3.65276
   },
   {
     "nombre": "El Bodi",
-    "tipo": "Pinchos y tortilla",
+    "tipos": [
+      "Pinchos y tortilla"
+    ],
     "direccion": "Calle de la Autonomía 2, Santander",
     "lat": 43.48332,
     "lng": -3.79109,
@@ -108,7 +128,9 @@
   },
   {
     "nombre": "El Bulín de la Tasca",
-    "tipo": "Pizzería",
+    "tipos": [
+      "Pizzería"
+    ],
     "direccion": "Calle Gándara 3, Santander",
     "lat": 43.46288,
     "lng": -3.79843,
@@ -120,7 +142,9 @@
   },
   {
     "nombre": "El Caserío",
-    "tipo": "Rabas y raciones",
+    "tipos": [
+      "Rabas y raciones"
+    ],
     "direccion": "Calle Los Locos 1, Suances",
     "lat": 43.44066,
     "lng": -4.04483,
@@ -131,7 +155,9 @@
   },
   {
     "nombre": "El Cazurro",
-    "tipo": "Cocina tradicional",
+    "tipos": [
+      "Cocina tradicional"
+    ],
     "direccion": "Barrio La Arnía, Liencres (Piélagos)",
     "lat": 43.47273,
     "lng": -3.91725,
@@ -142,7 +168,9 @@
   },
   {
     "nombre": "El Diluvio",
-    "tipo": "Pinchos y tortilla",
+    "tipos": [
+      "Pinchos y tortilla"
+    ],
     "direccion": "Calle Ataúlfo Argenta 14, Santander",
     "lat": 43.46209,
     "lng": -3.80427,
@@ -154,7 +182,9 @@
   },
   {
     "nombre": "El Remedio",
-    "tipo": "Cocina tradicional",
+    "tipos": [
+      "Cocina tradicional"
+    ],
     "direccion": "Ermita del Remedio, Ruiloba",
     "lat": 43.39188,
     "lng": -4.26192,
@@ -164,7 +194,9 @@
   },
   {
     "nombre": "El Sol",
-    "tipo": "Pinchos y tortilla",
+    "tipos": [
+      "Pinchos y tortilla"
+    ],
     "direccion": "Calle Santa Lucía, Santander",
     "lat": 43.46432,
     "lng": -3.79944,
@@ -175,7 +207,9 @@
   },
   {
     "nombre": "Eleonora",
-    "tipo": "Pizzería",
+    "tipos": [
+      "Pizzería"
+    ],
     "direccion": "Calle Ataúlfo Argenta 70, Santander",
     "lat": 43.46269,
     "lng": -3.79806,
@@ -186,7 +220,9 @@
   },
   {
     "nombre": "Fusta & Cebada",
-    "tipo": "Café y repostería",
+    "tipos": [
+      "Café y repostería"
+    ],
     "direccion": "Calle Cascabel 137, Gornazo (Miengo)",
     "lat": 43.40981,
     "lng": -3.98787,
@@ -194,7 +230,9 @@
   },
   {
     "nombre": "La Befana",
-    "tipo": "Pizzería",
+    "tipos": [
+      "Pizzería"
+    ],
     "direccion": "Calle Los Tilos 1, Solares",
     "lat": 43.38334,
     "lng": -3.74026,
@@ -205,7 +243,9 @@
   },
   {
     "nombre": "La Mar",
-    "tipo": "Marisco",
+    "tipos": [
+      "Marisco"
+    ],
     "direccion": "Calle Peña Herbosa, Santander",
     "lat": 43.46347,
     "lng": -3.79911,
@@ -216,7 +256,9 @@
   },
   {
     "nombre": "La Oca en el Océano",
-    "tipo": "Café y repostería",
+    "tipos": [
+      "Café y repostería"
+    ],
     "direccion": "Barrio Monasterio 61, Ruente",
     "lat": 43.26105,
     "lng": -4.26421,
@@ -224,7 +266,9 @@
   },
   {
     "nombre": "La Tertulia",
-    "tipo": "Pinchos y tortilla",
+    "tipos": [
+      "Pinchos y tortilla"
+    ],
     "direccion": "Calle La Pereda 8A, Santander",
     "lat": 43.48113,
     "lng": -3.7969,
@@ -235,7 +279,9 @@
   },
   {
     "nombre": "La Tucho",
-    "tipo": "Rabas y raciones",
+    "tipos": [
+      "Rabas y raciones"
+    ],
     "direccion": "Calle Corbán 12, San Román de la Llanilla (Santander)",
     "lat": 43.46613,
     "lng": -3.86781,
@@ -245,7 +291,9 @@
   },
   {
     "nombre": "Los Pasiegos de Diego",
-    "tipo": "Hamburguesas",
+    "tipos": [
+      "Hamburguesas"
+    ],
     "direccion": "Barrio Las Barreras, Hoznayo (Entrambasaguas)",
     "lat": 43.38848,
     "lng": -3.68881,
@@ -257,7 +305,9 @@
   },
   {
     "nombre": "Mercado del Este",
-    "tipo": "Mercado gastronómico",
+    "tipos": [
+      "Mercado gastronómico"
+    ],
     "direccion": "Calle Bailén, Santander",
     "lat": 43.46226,
     "lng": -3.804,
@@ -268,7 +318,9 @@
   },
   {
     "nombre": "Núvola",
-    "tipo": "Pizzería",
+    "tipos": [
+      "Pizzería"
+    ],
     "direccion": "Calle Coterillo 2, Loredo (Ribamontán al Mar)",
     "lat": 43.46093,
     "lng": -3.72015,
@@ -280,14 +332,18 @@
   },
   {
     "nombre": "Palacio de los Acevedo",
-    "tipo": "Cocina tradicional",
+    "tipos": [
+      "Cocina tradicional"
+    ],
     "direccion": "Barrio La Plaza 2, Hoznayo (Entrambasaguas)",
     "lat": 43.38872,
     "lng": -3.70083
   },
   {
     "nombre": "Pascual \"El Chili\"",
-    "tipo": "Cocina tradicional",
+    "tipos": [
+      "Cocina tradicional"
+    ],
     "direccion": "Paseo Pereda 4, Santoña",
     "lat": 43.43906,
     "lng": -3.44664,
@@ -295,7 +351,9 @@
   },
   {
     "nombre": "Pepillo's Pizza",
-    "tipo": "Pizzería",
+    "tipos": [
+      "Pizzería"
+    ],
     "direccion": "Barrio Baranda 2, Escalante",
     "lat": 43.44751,
     "lng": -3.53379,
@@ -307,7 +365,9 @@
   },
   {
     "nombre": "Primera Vaca",
-    "tipo": "Pizzería",
+    "tipos": [
+      "Pizzería"
+    ],
     "direccion": "Barrio Suesa, Suesa (Ribamontán al Mar)",
     "lat": 43.44024,
     "lng": -3.7156,
@@ -319,7 +379,9 @@
   },
   {
     "nombre": "Solórzano",
-    "tipo": "Vermut y aperitivo",
+    "tipos": [
+      "Vermut y aperitivo"
+    ],
     "direccion": "Calle Peña Herbosa 17, Santander",
     "lat": 43.46355,
     "lng": -3.79833,
@@ -331,7 +393,9 @@
   },
   {
     "nombre": "The Surfer's Burger",
-    "tipo": "Hamburguesas",
+    "tipos": [
+      "Hamburguesas"
+    ],
     "direccion": "Calle Isla de Mouro 4, Somo (Ribamontán al Mar)",
     "lat": 43.45437,
     "lng": -3.74326,

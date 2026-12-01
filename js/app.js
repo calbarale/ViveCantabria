@@ -28,6 +28,9 @@ const RADIOS = [0, 1, 2, 5, 10, 25, 50];      // km (0 = sin límite)
 const CLAVE_GUARDADOS = 'vivecantabria:guardados';
 
 const catDe = (cat) => CATEGORIAS.find((c) => c.nombre === cat) || {};
+// Un sitio puede tener varios tipos ("tipos": [...]); se acepta también el antiguo "tipo"
+const tiposDe = (r) => (Array.isArray(r.tipos) ? r.tipos : r.tipo ? [r.tipo] : []);
+const textoTipos = (r) => (tiposDe(r).length ? ': ' + esc(tiposDe(r).join(', ')) : '');
 const colorDe = (cat) => catDe(cat).color || 'var(--color-cat-otro)';
 const iconoDe = (cat) => svgIcono(catDe(cat).icono);
 
@@ -237,14 +240,14 @@ function escribirUrl() {
 
 const visibles = () => sitios.filter((s) =>
   (filtroCat === 'Todos' || s.r.categoria === filtroCat) &&
-  (filtroTipo === 'Todos' || s.r.tipo === filtroTipo) &&
+  (filtroTipo === 'Todos' || tiposDe(s.r).includes(filtroTipo)) &&
   (!soloGuardados || esGuardado(s)) &&
   (radioKm === 0 || !origen || s.dist <= radioKm * 1000)
 );
 
 // ---------- Plantillas ----------
 function lineaCategoria(r) {
-  return `<span style="--c:${colorDe(r.categoria)};display:contents">${iconoDe(r.categoria)}</span>${esc(r.categoria)}${r.tipo ? ': ' + esc(r.tipo) : ''}`;
+  return `<span style="--c:${colorDe(r.categoria)};display:contents">${iconoDe(r.categoria)}</span>${esc(r.categoria)}${textoTipos(r)}`;
 }
 
 function distMeta(s) {
@@ -300,7 +303,7 @@ function destacadoHtml(s) {
     <span class="dest-ico" aria-hidden="true">${f ? `<img src="${esc(f)}" alt="" loading="lazy" decoding="async" width="40" height="40">` : iconoDe(r.categoria)}</span>
     <span class="dest-txt">
       <h3 class="dest-nombre" translate="no">${esc(r.nombre)}</h3>
-      <span class="dest-meta">${esc(r.categoria)}${r.tipo ? ': ' + esc(r.tipo) : ''}</span>
+      <span class="dest-meta">${esc(r.categoria)}${textoTipos(r)}</span>
     </span>
     ${s.dist != null ? `<span class="dest-dist num">${formatoDistancia(s.dist)}</span>` : '<span class="dest-dist"></span>'}
     <span class="dest-acc">
@@ -406,8 +409,13 @@ function destacar(s, volar) {
     abrirPopup(s);
     const m = $('.mapa-wrap').getBoundingClientRect();
     if (m.top < 0 || m.bottom > innerHeight) $('.mapa-wrap').scrollIntoView({ behavior: suave(), block: esMovil() ? 'start' : 'center' });
-  } else {
+  } else if (!esMovil()) {
+    // En escritorio la lista está al lado del mapa y se lleva el sitio a la vista.
     document.getElementById('t-' + s.i)?.scrollIntoView({ block: 'nearest', behavior: suave() });
+  } else {
+    // En el móvil la página no se mueve: se centra el sitio, un poco por debajo
+    // del centro, para que su recuadro quepa entero encima del marcador.
+    mapa.easeTo({ center: [s.r.lng, s.r.lat], offset: [0, 90], duration: dur(400) });
   }
 }
 
@@ -499,7 +507,7 @@ function construirCategorias() {
 function construirFiltrosTipo() {
   const cont = $('#filtros-tipo');
   const tipos = filtroCat === 'Todos' ? [] : [...new Set(
-    sitios.filter((s) => s.r.categoria === filtroCat).map((s) => s.r.tipo).filter(Boolean)
+    sitios.filter((s) => s.r.categoria === filtroCat).flatMap((s) => tiposDe(s.r))
   )];
   if (tipos.length < 2) { cont.hidden = true; cont.innerHTML = ''; return; }
   const chip = (valor) => `<button type="button" class="chip" aria-pressed="${filtroTipo === valor}" data-valor="${esc(valor)}">${esc(valor)}</button>`;
@@ -962,7 +970,7 @@ cargarDatos().then(({ todos, fallidas, sinCoordenadas }) => {
   if (catUrl && sitios.some((s) => s.r.categoria === catUrl)) {
     filtroCat = catUrl;
     const tipoUrl = params.get('tipo');
-    if (tipoUrl && sitios.some((s) => s.r.categoria === catUrl && s.r.tipo === tipoUrl)) filtroTipo = tipoUrl;
+    if (tipoUrl && sitios.some((s) => s.r.categoria === catUrl && tiposDe(s.r).includes(tipoUrl))) filtroTipo = tipoUrl;
   }
   const kmUrl = Number(params.get('km'));
   if (RADIOS.includes(kmUrl)) { radioKm = kmUrl; construirRadio(); }

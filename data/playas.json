@@ -1,14 +1,18 @@
 [
   {
     "nombre": "Berria",
-    "tipo": "Natural",
+    "tipos": [
+      "Natural"
+    ],
     "direccion": "Playa de Berria, Santoña",
     "lat": 43.465,
     "lng": -3.4685
   },
   {
     "nombre": "El Sardinero",
-    "tipo": "Urbana",
+    "tipos": [
+      "Urbana"
+    ],
     "direccion": "Playa de El Sardinero, Santander",
     "lat": 43.4773,
     "lng": -3.7872,
@@ -16,14 +20,18 @@
   },
   {
     "nombre": "Langre",
-    "tipo": "Natural",
+    "tipos": [
+      "Natural"
+    ],
     "direccion": "Playa de Langre, Ribamontán al Mar",
     "lat": 43.4757,
     "lng": -3.6895
   },
   {
     "nombre": "Oyambre",
-    "tipo": "Surf",
+    "tipos": [
+      "Surf"
+    ],
     "direccion": "Playa de Oyambre, San Vicente de la Barquera",
     "lat": 43.394,
     "lng": -4.3359,
@@ -34,7 +42,9 @@
   },
   {
     "nombre": "Somo",
-    "tipo": "Surf",
+    "tipos": [
+      "Surf"
+    ],
     "direccion": "Playa de Somo, Ribamontán al Mar",
     "lat": 43.4595,
     "lng": -3.7314

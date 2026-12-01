@@ -1,61 +1,77 @@
 [
   {
     "nombre": "Bárcena Mayor",
-    "tipo": "Montaña",
+    "tipos": [
+      "Montaña"
+    ],
     "direccion": "Bárcena Mayor, Los Tojos, Cantabria",
     "lat": 43.143,
     "lng": -4.1933
   },
   {
     "nombre": "Carmona",
-    "tipo": "Interior",
+    "tipos": [
+      "Interior"
+    ],
     "direccion": "Carmona, Cabuérniga",
     "lat": 43.2542,
     "lng": -4.35911
   },
   {
     "nombre": "Comillas",
-    "tipo": "Modernista",
+    "tipos": [
+      "Modernista"
+    ],
     "direccion": "Comillas, Cantabria",
     "lat": 43.3855,
     "lng": -4.2901
   },
   {
     "nombre": "Liérganes",
-    "tipo": "Interior",
+    "tipos": [
+      "Interior"
+    ],
     "direccion": "Liérganes, Cantabria",
     "lat": 43.3457,
     "lng": -3.7432
   },
   {
     "nombre": "Potes",
-    "tipo": "Montaña",
+    "tipos": [
+      "Montaña"
+    ],
     "direccion": "Potes, Cantabria",
     "lat": 43.1537,
     "lng": -4.6234
   },
   {
     "nombre": "San Vicente de la Barquera",
-    "tipo": "Costero",
+    "tipos": [
+      "Costero"
+    ],
     "direccion": "San Vicente de la Barquera, Cantabria",
     "lat": 43.3832,
     "lng": -4.4003
   },
   {
     "nombre": "Santillana del Mar",
-    "tipo": "Medieval",
+    "tipos": [
+      "Medieval"
+    ],
     "direccion": "Santillana del Mar, Cantabria",
     "lat": 43.3907,
     "lng": -4.108,
-    "nota": "Ejemplo: escribe aquí qué ver y cuánto tiempo dedicarle.",
     "destacado": true,
+    "nota": "Ejemplo: escribe aquí qué ver y cuánto tiempo dedicarle.",
     "etiquetas": [
       "Para pasear"
     ]
   },
   {
     "nombre": "Suances",
-    "tipo": "Costero",
+    "tipos": [
+      "Costero"
+    ],
     "direccion": "Suances, Cantabria",
     "lat": 43.42601,
     "lng": -4.04157

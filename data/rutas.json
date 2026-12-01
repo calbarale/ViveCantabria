@@ -1,28 +1,36 @@
 [
   {
     "nombre": "Cascada del Asón",
-    "tipo": "Cascada",
+    "tipos": [
+      "Cascada"
+    ],
     "direccion": "Nacimiento del río Asón, Soba",
     "lat": 43.2049,
     "lng": -3.58627
   },
   {
     "nombre": "Cascada del Gándara",
-    "tipo": "Cascada",
+    "tipos": [
+      "Cascada"
+    ],
     "direccion": "Cascadas del río Gándara, Soba",
     "lat": 43.1927,
     "lng": -3.5664
   },
   {
     "nombre": "Churrón de Borleña",
-    "tipo": "Cascada",
+    "tipos": [
+      "Cascada"
+    ],
     "direccion": "Borleña, Corvera de Toranzo",
     "lat": 43.22917,
     "lng": -3.97009
   },
   {
     "nombre": "Costa Quebrada",
-    "tipo": "Costera",
+    "tipos": [
+      "Costera"
+    ],
     "direccion": "Playa de La Arnía, Liencres (Piélagos)",
     "lat": 43.4742,
     "lng": -3.9159,
@@ -30,7 +38,9 @@
   },
   {
     "nombre": "Dunas de Liencres",
-    "tipo": "Costera",
+    "tipos": [
+      "Costera"
+    ],
     "direccion": "Parque Natural Dunas de Liencres, Piélagos",
     "lat": 43.4561,
     "lng": -3.952,
@@ -41,21 +51,27 @@
   },
   {
     "nombre": "Faro del Caballo",
-    "tipo": "Costera",
+    "tipos": [
+      "Costera"
+    ],
     "direccion": "Acceso al Faro del Caballo, Santoña",
     "lat": 43.45147,
     "lng": -3.42561
   },
   {
     "nombre": "Los Ojos del Diablo",
-    "tipo": "Monte y costa",
+    "tipos": [
+      "Monte y costa"
+    ],
     "direccion": "Arcos de Llanegro, Liendo",
     "lat": 43.40863,
     "lng": -3.34032
   },
   {
     "nombre": "Monte Buciero",
-    "tipo": "Monte y costa",
+    "tipos": [
+      "Monte y costa"
+    ],
     "direccion": "Monte Buciero, Santoña",
     "lat": 43.4512,
     "lng": -3.4369,
@@ -63,14 +79,18 @@
   },
   {
     "nombre": "Pozo de la Arbencia",
-    "tipo": "Cascada",
+    "tipos": [
+      "Cascada"
+    ],
     "direccion": "Cascada de la Arbencia, Hermandad de Campoo de Suso",
     "lat": 43.08711,
     "lng": -4.14387
   },
   {
     "nombre": "Secuoyas del Monte Cabezón",
-    "tipo": "Bosque",
+    "tipos": [
+      "Bosque"
+    ],
     "direccion": "Monumento Natural de las Secuoyas, Cabezón de la Sal",
     "lat": 43.3196,
     "lng": -4.25938,
@@ -81,7 +101,9 @@
   },
   {
     "nombre": "Senda fluvial del Nansa",
-    "tipo": "Senda fluvial",
+    "tipos": [
+      "Senda fluvial"
+    ],
     "direccion": "Muñorrodero, Val de San Vicente",
     "lat": 43.35769,
     "lng": -4.49574
