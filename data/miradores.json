@@ -33,7 +33,8 @@
     "etiquetas": [
       "Atardecer",
       "Vistas al mar"
-    ]
+    ],
+    "web": "https://www.puertosantander.es/es/faro-de-cabo-mayor"
   },
   {
     "nombre": "Fuente Dé (teleférico)",
@@ -42,7 +43,8 @@
     ],
     "direccion": "Teleférico de Fuente Dé, Camaleño",
     "lat": 43.1488,
-    "lng": -4.8088
+    "lng": -4.8088,
+    "web": "https://telefericodefuentede.com/"
   },
   {
     "nombre": "Los Tranquilos",

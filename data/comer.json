@@ -11,7 +11,8 @@
     "etiquetas": [
       "Con vistas",
       "Brunch"
-    ]
+    ],
+    "web": "https://www.instagram.com/avrilerestaurante/"
   },
   {
     "nombre": "Bar del Puerto",
@@ -23,7 +24,8 @@
     "lng": -3.79694,
     "etiquetas": [
       "Vermut"
-    ]
+    ],
+    "web": "https://bardelpuerto.com/"
   },
   {
     "nombre": "Binuka's Burger",
@@ -48,7 +50,8 @@
     "lng": -3.85379,
     "etiquetas": [
       "Hamburguesas"
-    ]
+    ],
+    "web": "https://bocaburger.es/"
   },
   {
     "nombre": "Cafetería Nubes",
@@ -74,7 +77,8 @@
     "nota": "Sin duda, la mejor tortilla de Cantabria.",
     "etiquetas": [
       "Tortilla"
-    ]
+    ],
+    "web": "https://grupocanadio.com/canadio/"
   },
   {
     "nombre": "Centro Botín",
@@ -88,7 +92,8 @@
     "etiquetas": [
       "Tortilla",
       "Con vistas"
-    ]
+    ],
+    "web": "https://www.centrobotin.org/cafe-centro-botin/"
   },
   {
     "nombre": "Chiringuito de la playa de Tagle",
@@ -101,7 +106,8 @@
     "nota": "Picoteo y buen pescado al lado del mar.",
     "etiquetas": [
       "Con vistas"
-    ]
+    ],
+    "web": "https://www.instagram.com/chiringuitoelsable/"
   },
   {
     "nombre": "Chiringuito de Los Locos",
@@ -114,7 +120,8 @@
     "nota": "Con vistas a la playa de Los Locos.",
     "etiquetas": [
       "Con vistas"
-    ]
+    ],
+    "web": "https://www.instagram.com/chiringuitoloslocos/"
   },
   {
     "nombre": "Dar Leña",
@@ -135,7 +142,8 @@
     ],
     "direccion": "Barrio La Iglesia, Anero (Ribamontán al Monte)",
     "lat": 43.39744,
-    "lng": -3.65276
+    "lng": -3.65276,
+    "web": "https://elbarucodeanero.com/"
   },
   {
     "nombre": "El Bodi",
@@ -162,7 +170,8 @@
     "etiquetas": [
       "Pizza",
       "Opción vegana"
-    ]
+    ],
+    "web": "https://www.instagram.com/elbulindelatasca/"
   },
   {
     "nombre": "El Caserío",
@@ -175,7 +184,8 @@
     "nota": "Muy buenas rabas.",
     "etiquetas": [
       "Rabas"
-    ]
+    ],
+    "web": "https://caserio.com/"
   },
   {
     "nombre": "El Cazurro",
@@ -188,7 +198,8 @@
     "nota": "Con vistas al mar.",
     "etiquetas": [
       "Con vistas"
-    ]
+    ],
+    "web": "https://www.facebook.com/elcazurro.barrestaurante/"
   },
   {
     "nombre": "El Diluvio",
@@ -214,7 +225,8 @@
     "lng": -4.26192,
     "etiquetas": [
       "Con vistas"
-    ]
+    ],
+    "web": "https://restauranteelremedio.com/"
   },
   {
     "nombre": "El Sol",
@@ -240,7 +252,8 @@
     "nota": "Pizza napolitana.",
     "etiquetas": [
       "Pizza"
-    ]
+    ],
+    "web": "https://www.instagram.com/eleonorapizzas/"
   },
   {
     "nombre": "Fusta & Cebada",
@@ -250,7 +263,8 @@
     "direccion": "Calle Cascabel 137, Gornazo (Miengo)",
     "lat": 43.40981,
     "lng": -3.98787,
-    "nota": "Una merienda en un sitio especial."
+    "nota": "Una merienda en un sitio especial.",
+    "web": "https://www.facebook.com/fustaycebada/"
   },
   {
     "nombre": "La Befana",
@@ -263,7 +277,8 @@
     "nota": "Pizzas y pastas caseras.",
     "etiquetas": [
       "Pizza"
-    ]
+    ],
+    "web": "https://www.instagram.com/labefana_solares/"
   },
   {
     "nombre": "La Cantina de Fontibre",
@@ -276,7 +291,8 @@
     "nota": "Sitio muy acogedor.",
     "etiquetas": [
       "Opción vegana"
-    ]
+    ],
+    "web": "https://www.instagram.com/lacantinadefontibre/"
   },
   {
     "nombre": "La Mar",
@@ -289,7 +305,8 @@
     "etiquetas": [
       "Vermut",
       "Ostras"
-    ]
+    ],
+    "web": "https://www.instagram.com/lamar_oysters/"
   },
   {
     "nombre": "La Oca en el Océano",
@@ -299,7 +316,8 @@
     "direccion": "Barrio Monasterio 61, Ruente",
     "lat": 43.26105,
     "lng": -4.26421,
-    "nota": "Meriendas espectaculares en un sitio único."
+    "nota": "Meriendas espectaculares en un sitio único.",
+    "web": "https://www.laocaeneloceano.com/"
   },
   {
     "nombre": "La Terrazuca de Gerra",
@@ -312,7 +330,8 @@
     "nota": "Preciosas vistas.",
     "etiquetas": [
       "Con vistas"
-    ]
+    ],
+    "web": "https://www.instagram.com/laterrazucadegerra/"
   },
   {
     "nombre": "La Tertulia",
@@ -325,7 +344,8 @@
     "nota": "Top 3.",
     "etiquetas": [
       "Tortilla"
-    ]
+    ],
+    "web": "https://latertuliasantander.es/"
   },
   {
     "nombre": "La Tucho",
@@ -337,7 +357,8 @@
     "lng": -3.86781,
     "etiquetas": [
       "Rabas"
-    ]
+    ],
+    "web": "https://www.instagram.com/latuchosantander/"
   },
   {
     "nombre": "Los Pasiegos de Diego",
@@ -351,7 +372,8 @@
     "etiquetas": [
       "Hamburguesas",
       "Sobaos y quesadas"
-    ]
+    ],
+    "web": "https://sobaoscantabria.es/"
   },
   {
     "nombre": "Mercado del Este",
@@ -364,7 +386,8 @@
     "nota": "Puestos de comida con mesas en el centro.",
     "etiquetas": [
       "Vermut"
-    ]
+    ],
+    "web": "https://mercadodeleste.es/"
   },
   {
     "nombre": "Mesón Dos Pozos y Jimena",
@@ -377,7 +400,8 @@
     "nota": "Premio al mejor cachopo de Cantabria.",
     "etiquetas": [
       "Cachopo"
-    ]
+    ],
+    "web": "https://www.dospozos.es/"
   },
   {
     "nombre": "Núvola",
@@ -400,7 +424,8 @@
     ],
     "direccion": "Barrio La Plaza 2, Hoznayo (Entrambasaguas)",
     "lat": 43.38872,
-    "lng": -3.70083
+    "lng": -3.70083,
+    "web": "https://www.palaciodelosacevedo.com/"
   },
   {
     "nombre": "Pascual \"El Chili\"",
@@ -410,7 +435,8 @@
     "direccion": "Paseo Pereda 4, Santoña",
     "lat": 43.43906,
     "lng": -3.44664,
-    "nota": "Pescado"
+    "nota": "Pescado",
+    "web": "https://www.instagram.com/restaurantepascual/"
   },
   {
     "nombre": "Pastelería Hojaldrería Cristina",
@@ -424,7 +450,8 @@
     "etiquetas": [
       "Para llevar",
       "Hojaldre"
-    ]
+    ],
+    "web": "https://www.instagram.com/cristinahojaldreria/"
   },
   {
     "nombre": "Pepillo's Pizza",
@@ -438,7 +465,8 @@
     "etiquetas": [
       "Pizza",
       "Para llevar"
-    ]
+    ],
+    "web": "https://www.instagram.com/pepillospizza/"
   },
   {
     "nombre": "Primera Vaca",
@@ -452,7 +480,8 @@
     "etiquetas": [
       "Pizza",
       "Horno de leña"
-    ]
+    ],
+    "web": "https://restauranteprimeravaca.com/"
   },
   {
     "nombre": "Solórzano",
@@ -466,7 +495,8 @@
     "etiquetas": [
       "Vermut",
       "Rabas"
-    ]
+    ],
+    "web": "https://barsolorzano.com/"
   },
   {
     "nombre": "The Surfer's Burger",
@@ -480,6 +510,7 @@
     "etiquetas": [
       "Hamburguesas",
       "Smash"
-    ]
+    ],
+    "web": "https://thesurfersburger.com/"
   }
 ]
