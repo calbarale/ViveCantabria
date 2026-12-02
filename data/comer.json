@@ -90,6 +90,45 @@
     "telefono": "942 314 149"
   },
   {
+    "nombre": "Casa El Macho",
+    "tipos": [
+      "Sobaos y quesadas"
+    ],
+    "direccion": "Calle La Campera 9, Selaya",
+    "lat": 43.21289,
+    "lng": -3.80591,
+    "nota": "de toda la vida",
+    "web": "https://casaelmacho.com/",
+    "telefono": "942 590 219"
+  },
+  {
+    "nombre": "Casa Olmo",
+    "tipos": [
+      "Sobaos y quesadas"
+    ],
+    "direccion": "Calle Casa Olmo 3, Ontaneda (Corvera de Toranzo)",
+    "lat": 43.1973,
+    "lng": -3.92318,
+    "web": "https://www.casaolmo.com/",
+    "telefono": "942 594 054"
+  },
+  {
+    "nombre": "Casa Vejo",
+    "tipos": [
+      "Confitería"
+    ],
+    "direccion": "Calle Mayor 32, Reinosa",
+    "lat": 43.00125,
+    "lng": -4.13661,
+    "nota": "Las reinosas son su dulce típico",
+    "web": "https://casavejo.com",
+    "redes": [
+      "https://www.instagram.com/casa_vejo/",
+      "https://www.facebook.com/casavejo.es/"
+    ],
+    "telefono": "942 750 694"
+  },
+  {
     "nombre": "Centro Botín",
     "tipos": [
       "Pinchos y tortilla"
@@ -301,6 +340,22 @@
     "telefono": "648 773 079"
   },
   {
+    "nombre": "Helados de Luna",
+    "tipos": [
+      "Confitería"
+    ],
+    "direccion": "Calle Isla de Mouro 2, Somo",
+    "lat": 43.45415,
+    "lng": -3.74332,
+    "nota": "sabores originales",
+    "web": "https://heladosdeluna.com/",
+    "redes": [
+      "https://www.instagram.com/heladosdeluna/",
+      "http://facebook.com/heladosdeluna"
+    ],
+    "telefono": "650 149 581"
+  },
+  {
     "nombre": "La Befana",
     "tipos": [
       "Pizzería"
@@ -333,6 +388,21 @@
       "https://www.instagram.com/lacantinadefontibre/"
     ],
     "telefono": "942 745 733"
+  },
+  {
+    "nombre": "La Casa Azul (Royal III)",
+    "tipos": [
+      "Confitería"
+    ],
+    "direccion": "Salida 269 Autovía A-8, Los Tánagos, Pesués (Val de San Vicente)",
+    "lat": 43.37372,
+    "lng": -4.46316,
+    "nota": "Para probar las corbatas de Unquera. También palmeras gigantes",
+    "web": "https://www.corbatasroyal.com/",
+    "redes": [
+      "https://www.facebook.com/La-Casa-Azul-Royal-III-359483877477509/"
+    ],
+    "telefono": "942 718 049"
   },
   {
     "nombre": "La Mar",
@@ -413,7 +483,8 @@
     "nombre": "Los Pasiegos de Diego",
     "tipos": [
       "Hamburguesas",
-      "Café y repostería"
+      "Café y repostería",
+      "Sobaos y quesadas"
     ],
     "direccion": "Barrio Las Barreras, Hoznayo (Entrambasaguas)",
     "lat": 43.38848,
@@ -546,6 +617,96 @@
     ],
     "web": "https://restauranteprimeravaca.com/",
     "telefono": "942 504 130"
+  },
+  {
+    "nombre": "Regma",
+    "tipos": [
+      "Confitería"
+    ],
+    "direccion": "Paseo de Pereda 5, Santander",
+    "lat": 43.46188,
+    "lng": -3.80463,
+    "nota": "Los mejores helados de Cantabria, de toda la vida",
+    "web": "https://www.regma.es/",
+    "redes": [
+      "https://www.instagram.com/regma.es/",
+      "https://www.facebook.com/RegmaOficial"
+    ],
+    "telefono": "942 224 627"
+  },
+  {
+    "nombre": "Sobaos El Andral",
+    "tipos": [
+      "Sobaos y quesadas"
+    ],
+    "direccion": "Barrio El Andral 6, Selaya",
+    "lat": 43.2059,
+    "lng": -3.80702,
+    "nota": "Increible sobao de medio kilo",
+    "web": "https://elandral.es/",
+    "redes": [
+      "https://www.instagram.com/sobaoselandral/",
+      "https://www.facebook.com/sobaos.elandral/"
+    ],
+    "telefono": "942 591 168"
+  },
+  {
+    "nombre": "Sobaos Etelvina Sañudo",
+    "tipos": [
+      "Sobaos y quesadas"
+    ],
+    "direccion": "Calle El Cruce 3, Vega de Pas",
+    "lat": 43.15631,
+    "lng": -3.78393,
+    "web": "http://www.sobaosetelvina.com/",
+    "redes": [
+      "https://www.instagram.com/sobaosetelvina/",
+      "https://www.facebook.com/Sobaos-Pasiegos-Etelvina-109378077402813"
+    ],
+    "telefono": "942 595 052"
+  },
+  {
+    "nombre": "Sobaos Joselín",
+    "tipos": [
+      "Sobaos y quesadas"
+    ],
+    "direccion": "Calle Pola 3, Selaya",
+    "lat": 43.2228,
+    "lng": -3.80953,
+    "nota": "no te pierdas su museo",
+    "web": "https://www.sobaosjoselin.com/",
+    "redes": [
+      "https://www.instagram.com/sobaosjoselin/",
+      "https://www.facebook.com/joselinsobaospasiegos/"
+    ],
+    "telefono": "942 590 268"
+  },
+  {
+    "nombre": "Sobaos La Zapita",
+    "tipos": [
+      "Sobaos y quesadas"
+    ],
+    "direccion": "El Cruce 22, Vega de Pas",
+    "lat": 43.15744,
+    "lng": -3.78313,
+    "web": "https://sobaoslazapita.es/",
+    "telefono": "652 095 791"
+  },
+  {
+    "nombre": "Sobaos y Quesadas Luca",
+    "tipos": [
+      "Sobaos y quesadas"
+    ],
+    "direccion": "Carretera N-623, Alceda (Corvera de Toranzo)",
+    "lat": 43.19538,
+    "lng": -3.92059,
+    "nota": "los unicos de la lista que no IGP, pero no te los puedes perder",
+    "web": "https://www.sobaosyquesadasluca.com/",
+    "redes": [
+      "https://www.instagram.com/sobaosluca",
+      "https://www.facebook.com/sobaosluca"
+    ],
+    "telefono": "942 594 038"
   },
   {
     "nombre": "Solórzano",
