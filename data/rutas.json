@@ -2,7 +2,8 @@
   {
     "nombre": "Cascada del Asón",
     "tipos": [
-      "Cascada"
+      "Cascada",
+      "Senderismo"
     ],
     "direccion": "Nacimiento del río Asón, Soba",
     "lat": 43.2049,
@@ -18,18 +19,47 @@
     "lng": -3.5664
   },
   {
+    "nombre": "Cascadas de Úrsula",
+    "tipos": [
+      "Senderismo"
+    ],
+    "direccion": "Lamiña, Ruente",
+    "lat": 43.23302,
+    "lng": -4.28164
+  },
+  {
+    "nombre": "Castillo de Vispieres",
+    "tipos": [
+      "Senderismo"
+    ],
+    "direccion": "Castillo de Vispieres, Santillana del Mar",
+    "lat": 43.37879,
+    "lng": -4.09196
+  },
+  {
     "nombre": "Churrón de Borleña",
     "tipos": [
-      "Cascada"
+      "Cascada",
+      "Senderismo"
     ],
     "direccion": "Borleña, Corvera de Toranzo",
     "lat": 43.22917,
     "lng": -3.97009
   },
   {
+    "nombre": "Collados del Asón",
+    "tipos": [
+      "Senderismo"
+    ],
+    "direccion": "Centro de Interpretación Collados del Asón, La Gándara (Soba)",
+    "lat": 43.19117,
+    "lng": -3.56927
+  },
+  {
     "nombre": "Costa Quebrada",
     "tipos": [
-      "Costera"
+      "Costera",
+      "Senderismo"
     ],
     "direccion": "Playa de La Arnía, Liencres (Piélagos)",
     "lat": 43.4742,
@@ -52,7 +82,8 @@
   {
     "nombre": "Faro del Caballo",
     "tipos": [
-      "Costera"
+      "Costera",
+      "Senderismo"
     ],
     "direccion": "Acceso al Faro del Caballo, Santoña",
     "lat": 43.45147,
@@ -61,11 +92,39 @@
   {
     "nombre": "Los Ojos del Diablo",
     "tipos": [
-      "Monte y costa"
+      "Monte y costa",
+      "Senderismo"
     ],
     "direccion": "Arcos de Llanegro, Liendo",
     "lat": 43.40863,
     "lng": -3.34032
+  },
+  {
+    "nombre": "Marismas de Santoña",
+    "tipos": [
+      "Senderismo"
+    ],
+    "direccion": "Sendero de la Marisma, Santoña",
+    "lat": 43.45308,
+    "lng": -3.46485
+  },
+  {
+    "nombre": "Mirador La Picota",
+    "tipos": [
+      "Senderismo"
+    ],
+    "direccion": "Monte La Picota, Mortera (Piélagos)",
+    "lat": 43.43989,
+    "lng": -3.9445
+  },
+  {
+    "nombre": "Mirador Monte Cincho",
+    "tipos": [
+      "Senderismo"
+    ],
+    "direccion": "Monte Cincho, Arnuero",
+    "lat": 43.47963,
+    "lng": -3.55583
   },
   {
     "nombre": "Monte Buciero",
@@ -78,18 +137,47 @@
     "web": "https://www.wikiloc.com"
   },
   {
+    "nombre": "Pico Tres Mares",
+    "tipos": [
+      "Senderismo"
+    ],
+    "direccion": "Pico Tres Mares, Hermandad de Campoo de Suso",
+    "lat": 43.038,
+    "lng": -4.4042
+  },
+  {
     "nombre": "Pozo de la Arbencia",
     "tipos": [
-      "Cascada"
+      "Cascada",
+      "Senderismo"
     ],
     "direccion": "Cascada de la Arbencia, Hermandad de Campoo de Suso",
     "lat": 43.08711,
     "lng": -4.14387
   },
   {
+    "nombre": "Ruta costera desde Los Tranquilos",
+    "tipos": [
+      "Senderismo"
+    ],
+    "direccion": "Mirador de Los Tranquilos, Loredo (Ribamontán al Mar)",
+    "lat": 43.46976,
+    "lng": -3.72639
+  },
+  {
+    "nombre": "Ruta del Cares",
+    "tipos": [
+      "Senderismo"
+    ],
+    "direccion": "Poncebos, Cabrales (Asturias)",
+    "lat": 43.25655,
+    "lng": -4.83409
+  },
+  {
     "nombre": "Secuoyas del Monte Cabezón",
     "tipos": [
-      "Bosque"
+      "Bosque",
+      "Senderismo"
     ],
     "direccion": "Monumento Natural de las Secuoyas, Cabezón de la Sal",
     "lat": 43.3196,
@@ -102,10 +190,20 @@
   {
     "nombre": "Senda fluvial del Nansa",
     "tipos": [
-      "Senda fluvial"
+      "Senda fluvial",
+      "Senderismo"
     ],
     "direccion": "Muñorrodero, Val de San Vicente",
     "lat": 43.35769,
     "lng": -4.49574
+  },
+  {
+    "nombre": "Túnel de La Engaña",
+    "tipos": [
+      "Senderismo"
+    ],
+    "direccion": "Antigua estación de Yera, Vega de Pas",
+    "lat": 43.13358,
+    "lng": -3.73538
   }
 ]

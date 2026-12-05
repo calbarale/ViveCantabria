@@ -159,6 +159,17 @@ tactil.addEventListener('change', ajustarGestos);
 // Créditos del mapa plegados en la "i", para que no tapen el mapa en el móvil
 mapa.once('load', () => $('.maplibregl-ctrl-attrib')?.classList.remove('maplibregl-compact-show'));
 
+// Nombres del mapa en castellano: el estilo usa el nombre en inglés cuando lo
+// hay (p. ej. "Bay of Biscay"); se cambia por el español y, si no, el local.
+mapa.on('style.load', () => {
+  for (const capa of mapa.getStyle().layers) {
+    const campo = capa.layout && capa.layout['text-field'];
+    if (campo && JSON.stringify(campo).includes('name_en')) {
+      mapa.setLayoutProperty(capa.id, 'text-field', ['coalesce', ['get', 'name:es'], ['get', 'name']]);
+    }
+  }
+});
+
 // Botones de zoom y brújula (al pulsarla, el mapa vuelve a mirar al norte)
 mapa.addControl(new maplibregl.NavigationControl({ showCompass: true, showZoom: true }), 'top-right');
 
