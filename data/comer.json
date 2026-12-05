@@ -62,6 +62,16 @@
     "telefono": "722 441 152"
   },
   {
+    "nombre": "Boulevard 8",
+    "tipos": [
+      "Café y repostería"
+    ],
+    "direccion": "Paseo del Hombre Pez 8, Liérganes",
+    "lat": 43.34528,
+    "lng": -3.74381,
+    "telefono": "942 792 125"
+  },
+  {
     "nombre": "Cafetería Nubes",
     "tipos": [
       "Pinchos y tortilla"
@@ -115,7 +125,7 @@
   {
     "nombre": "Casa Vejo",
     "tipos": [
-      "Confitería"
+      "Café y repostería"
     ],
     "direccion": "Calle Mayor 32, Reinosa",
     "lat": 43.00125,
@@ -188,6 +198,21 @@
       "Pizza"
     ],
     "web": "https://www.ganasdelena.com/"
+  },
+  {
+    "nombre": "Dulce y Saladito",
+    "tipos": [
+      "Café y repostería"
+    ],
+    "direccion": "Avenida de Trasmiera 1, Somo",
+    "lat": 43.45372,
+    "lng": -3.74241,
+    "web": "https://www.creperiadulceysaladito.es/",
+    "redes": [
+      "https://www.instagram.com/creperiadulceysaladito/",
+      "https://www.facebook.com/creperiadulceysaladito/"
+    ],
+    "telefono": "629 649 449"
   },
   {
     "nombre": "El Baruco",
@@ -342,7 +367,7 @@
   {
     "nombre": "Helados de Luna",
     "tipos": [
-      "Confitería"
+      "Café y repostería"
     ],
     "direccion": "Calle Isla de Mouro 2, Somo",
     "lat": 43.45415,
@@ -392,7 +417,7 @@
   {
     "nombre": "La Casa Azul (Royal III)",
     "tipos": [
-      "Confitería"
+      "Café y repostería"
     ],
     "direccion": "Salida 269 Autovía A-8, Los Tánagos, Pesués (Val de San Vicente)",
     "lat": 43.37372,
@@ -603,6 +628,17 @@
     ]
   },
   {
+    "nombre": "Pompona",
+    "tipos": [
+      "Café y repostería"
+    ],
+    "direccion": "Calle Isaac Peral 2, Suances",
+    "lat": 43.43424,
+    "lng": -4.04397,
+    "web": "https://pompona.es/",
+    "telefono": "678 862 936"
+  },
+  {
     "nombre": "Primera Vaca",
     "tipos": [
       "Pizzería"
@@ -621,7 +657,7 @@
   {
     "nombre": "Regma",
     "tipos": [
-      "Confitería"
+      "Café y repostería"
     ],
     "direccion": "Paseo de Pereda 5, Santander",
     "lat": 43.46188,
