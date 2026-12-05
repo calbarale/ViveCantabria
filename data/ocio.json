@@ -1,1 +1,205 @@
-[]
+[
+  {
+    "nombre": "Casa de las Mareas",
+    "tipos": [
+      "Museos"
+    ],
+    "direccion": "Barrio La Llama 10, Soano (Arnuero)",
+    "lat": 43.48295,
+    "lng": -3.54649,
+    "telefono": "676 486 111"
+  },
+  {
+    "nombre": "Cueva de Altamira",
+    "tipos": [
+      "Cuevas"
+    ],
+    "direccion": "Museo de Altamira, Calle Marcelino Sanz de Sautuola s/n, Santillana del Mar",
+    "lat": 43.37741,
+    "lng": -4.1224,
+    "web": "https://www.cultura.gob.es/mnaltamira/",
+    "telefono": "942 818 005"
+  },
+  {
+    "nombre": "Cueva de Chufín",
+    "tipos": [
+      "Cuevas"
+    ],
+    "direccion": "Riclones, Rionansa",
+    "lat": 43.29253,
+    "lng": -4.45991,
+    "web": "https://cuevas.culturadecantabria.com/chufin/",
+    "telefono": "942 598 425"
+  },
+  {
+    "nombre": "Cueva de Covalanas",
+    "tipos": [
+      "Cuevas"
+    ],
+    "direccion": "Salto del Oso, Ramales de la Victoria",
+    "lat": 43.2456,
+    "lng": -3.45207,
+    "web": "https://cuevas.culturadecantabria.com/covalanas/",
+    "telefono": "942 598 425"
+  },
+  {
+    "nombre": "Cueva de Cullalvera",
+    "tipos": [
+      "Cuevas"
+    ],
+    "direccion": "Barrio La Casa, Ramales de la Victoria",
+    "lat": 43.2557,
+    "lng": -3.45814,
+    "web": "https://cuevas.culturadecantabria.com/cullalvera/",
+    "telefono": "942 598 425"
+  },
+  {
+    "nombre": "Cueva de El Castillo",
+    "tipos": [
+      "Cuevas"
+    ],
+    "direccion": "Monte Castillo, Puente Viesgo",
+    "lat": 43.29222,
+    "lng": -3.96549,
+    "web": "https://cuevas.culturadecantabria.com/el-castillo/",
+    "telefono": "942 598 425"
+  },
+  {
+    "nombre": "Cueva de El Pendo",
+    "tipos": [
+      "Cuevas"
+    ],
+    "direccion": "Barrio El Churi, Escobedo de Camargo",
+    "lat": 43.38839,
+    "lng": -3.91227,
+    "web": "https://cuevas.culturadecantabria.com/el-pendo/",
+    "telefono": "942 598 425"
+  },
+  {
+    "nombre": "Cueva de Hornos de la Peña",
+    "tipos": [
+      "Cuevas"
+    ],
+    "direccion": "Barrio Penías, San Felices de Buelna",
+    "lat": 43.26134,
+    "lng": -4.03002,
+    "web": "https://cuevas.culturadecantabria.com/hornos-de-la-pena/",
+    "telefono": "942 598 425"
+  },
+  {
+    "nombre": "Cueva de Las Monedas",
+    "tipos": [
+      "Cuevas"
+    ],
+    "direccion": "Monte Castillo, Puente Viesgo",
+    "lat": 43.28892,
+    "lng": -3.96769,
+    "web": "https://cuevas.culturadecantabria.com/las-monedas/",
+    "telefono": "942 598 425"
+  },
+  {
+    "nombre": "Cueva del Valle",
+    "tipos": [
+      "Cuevas"
+    ],
+    "direccion": "Villaparte, Rasines",
+    "lat": 43.29841,
+    "lng": -3.41926
+  },
+  {
+    "nombre": "Cueva El Soplao",
+    "tipos": [
+      "Cuevas"
+    ],
+    "direccion": "Prao El Collao s/n, Celis (Rionansa)",
+    "lat": 43.29648,
+    "lng": -4.41013,
+    "web": "https://www.elsoplao.es/",
+    "telefono": "902 820 282"
+  },
+  {
+    "nombre": "El Capricho de Gaudí",
+    "tipos": [
+      "Museos"
+    ],
+    "direccion": "Barrio Sobrellano s/n, Comillas",
+    "lat": 43.38368,
+    "lng": -4.2927,
+    "web": "https://www.elcaprichodegaudi.com/",
+    "telefono": "942 720 365"
+  },
+  {
+    "nombre": "Museo de la Tortura",
+    "tipos": [
+      "Museos"
+    ],
+    "direccion": "Calle Bertrand de Clisson 1, Santillana del Mar",
+    "lat": 43.39032,
+    "lng": -4.10721,
+    "web": "https://museodelatortura.com/",
+    "telefono": "942 840 273"
+  },
+  {
+    "nombre": "Museo de Prehistoria y Arqueología (MUPAC)",
+    "tipos": [
+      "Museos"
+    ],
+    "direccion": "Calle Bailén s/n (Mercado del Este), Santander",
+    "lat": 43.46226,
+    "lng": -3.804,
+    "web": "https://www.museosdecantabria.es/museo-de-prehistoria-y-arqueologia/visitar/situacion",
+    "telefono": "942 209 922"
+  },
+  {
+    "nombre": "Museo del Sobao Joselín",
+    "tipos": [
+      "Museos"
+    ],
+    "direccion": "Calle Pola 3, Selaya",
+    "lat": 43.2228,
+    "lng": -3.80953,
+    "web": "https://www.sobaosjoselin.com/",
+    "telefono": "942 590 268"
+  },
+  {
+    "nombre": "Museo Etnográfico de las Villas Pasiegas",
+    "tipos": [
+      "Museos"
+    ],
+    "direccion": "Calle Campogiro 6, Vega de Pas",
+    "lat": 43.15939,
+    "lng": -3.78427,
+    "telefono": "942 595 053"
+  },
+  {
+    "nombre": "Palacio de la Magdalena",
+    "tipos": [
+      "Museos"
+    ],
+    "direccion": "Avenida de la Reina Victoria s/n, Santander",
+    "lat": 43.46922,
+    "lng": -3.76608,
+    "web": "https://www.palaciomagdalena.com/",
+    "telefono": "942 203 084"
+  },
+  {
+    "nombre": "Refugio antiaéreo Mariana Pineda",
+    "tipos": [
+      "Museos"
+    ],
+    "direccion": "Plaza del Príncipe, Santander",
+    "lat": 43.46235,
+    "lng": -3.80562,
+    "web": "https://anillocultural.com/",
+    "telefono": "942 203 099"
+  },
+  {
+    "nombre": "Universidad Pontificia de Comillas",
+    "tipos": [
+      "Museos"
+    ],
+    "direccion": "Seminario Mayor, Comillas",
+    "lat": 43.38639,
+    "lng": -4.29887
+  }
+]
