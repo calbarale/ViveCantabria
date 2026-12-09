@@ -7,6 +7,7 @@
     "direccion": "Barrio La Llama 10, Soano (Arnuero)",
     "lat": 43.48295,
     "lng": -3.54649,
+    "web": "https://reservas.ecoparquedetrasmiera.com/ret-la-casa-de-las-mareas",
     "telefono": "676 486 111"
   },
   {
@@ -160,6 +161,7 @@
     "direccion": "Calle Campogiro 6, Vega de Pas",
     "lat": 43.15939,
     "lng": -3.78427,
+    "web": "https://www.vallespasiegos.eu/patrimonio/museo-etnografico-de-las-villas-pasiegas/",
     "telefono": "942 595 053"
   },
   {
@@ -185,12 +187,13 @@
     "telefono": "942 203 099"
   },
   {
-    "nombre": "Universidad Pontificia de Comillas",
+    "nombre": "Seminario Mayor de Comillas UPC",
     "tipos": [
       "Museos"
     ],
     "direccion": "Seminario Mayor, Comillas",
     "lat": 43.38639,
-    "lng": -4.29887
+    "lng": -4.29887,
+    "web": "https://centros.culturadecantabria.com/seminario-mayor-de-comillas/"
   }
 ]
