@@ -1,5 +1,19 @@
 [
   {
+    "nombre": "Amarella",
+    "tipos": [
+      "Café y repostería"
+    ],
+    "direccion": "Calle Calderón de la Barca 17, Santander",
+    "lat": 43.45982,
+    "lng": -3.80734,
+    "web": "https://amarellacafe.es/",
+    "redes": [
+      "https://www.instagram.com/amarellagrancafe/"
+    ],
+    "telefono": "942 821 675"
+  },
+  {
     "nombre": "Avrile",
     "tipos": [
       "Brunch"
@@ -82,6 +96,18 @@
     "nota": "Mucha variedad de tortillas. Ideal para desayunar.",
     "etiquetas": [
       "Tortilla"
+    ]
+  },
+  {
+    "nombre": "California Bagel Club",
+    "tipos": [
+      "Desayunos"
+    ],
+    "direccion": "Paseo de Menéndez Pelayo 57, Santander",
+    "lat": 43.46672,
+    "lng": -3.79628,
+    "redes": [
+      "https://www.instagram.com/californiabagelclub/"
     ]
   },
   {
@@ -365,6 +391,15 @@
     "telefono": "648 773 079"
   },
   {
+    "nombre": "Glitter",
+    "tipos": [
+      "Desayunos"
+    ],
+    "direccion": "Calle Gilberto Quijano, Torrelavega",
+    "lat": 43.35066,
+    "lng": -4.04861
+  },
+  {
     "nombre": "Helados de Luna",
     "tipos": [
       "Café y repostería"
@@ -379,6 +414,19 @@
       "http://facebook.com/heladosdeluna"
     ],
     "telefono": "650 149 581"
+  },
+  {
+    "nombre": "Jándala",
+    "tipos": [
+      "Desayunos"
+    ],
+    "direccion": "Barrio Evaristo Lavín 140B, Pedreña",
+    "lat": 43.44809,
+    "lng": -3.77041,
+    "redes": [
+      "https://www.instagram.com/espaciojandala/"
+    ],
+    "telefono": "668 593 986"
   },
   {
     "nombre": "La Befana",
@@ -505,6 +553,16 @@
     "telefono": "942 336 177"
   },
   {
+    "nombre": "Lastra Café",
+    "tipos": [
+      "Desayunos"
+    ],
+    "direccion": "Calle Santa Clara 10, Santander",
+    "lat": 43.46259,
+    "lng": -3.80751,
+    "telefono": "635 106 686"
+  },
+  {
     "nombre": "Los Pasiegos de Diego",
     "tipos": [
       "Hamburguesas",
@@ -552,6 +610,15 @@
     "telefono": "942 580 800"
   },
   {
+    "nombre": "Nüba Brunch",
+    "tipos": [
+      "Desayunos"
+    ],
+    "direccion": "Calle Ceballos 1, Suances",
+    "lat": 43.43018,
+    "lng": -4.0433
+  },
+  {
     "nombre": "Núvola",
     "tipos": [
       "Pizzería"
@@ -578,6 +645,15 @@
     "lng": -3.70083,
     "web": "https://www.palaciodelosacevedo.com/",
     "telefono": "942 502 580"
+  },
+  {
+    "nombre": "Panistas",
+    "tipos": [
+      "Café y repostería"
+    ],
+    "direccion": "Calle Hernán Cortés 42, Santander",
+    "lat": 43.46314,
+    "lng": -3.79722
   },
   {
     "nombre": "Pascual \"El Chili\"",
@@ -669,6 +745,16 @@
       "https://www.facebook.com/RegmaOficial"
     ],
     "telefono": "942 224 627"
+  },
+  {
+    "nombre": "Santa Café",
+    "tipos": [
+      "Café y repostería"
+    ],
+    "direccion": "Calle Marcelino Sanz de Sautuola 17, Santander",
+    "lat": 43.46357,
+    "lng": -3.80384,
+    "telefono": "942 071 984"
   },
   {
     "nombre": "Sobaos El Andral",

@@ -1,5 +1,14 @@
 [
   {
+    "nombre": "Cargadero de Dícido",
+    "tipos": [
+      "Senderismo"
+    ],
+    "direccion": "Paseo del Cargadero, Mioño, Castro Urdiales",
+    "lat": 43.36911,
+    "lng": -3.19473
+  },
+  {
     "nombre": "Cascada del Asón",
     "tipos": [
       "Cascada",
@@ -163,6 +172,15 @@
     "direccion": "Mirador de Los Tranquilos, Loredo (Ribamontán al Mar)",
     "lat": 43.46976,
     "lng": -3.72639
+  },
+  {
+    "nombre": "Ruta de los Molinos",
+    "tipos": [
+      "Senderismo"
+    ],
+    "direccion": "Bustaleguín, San Pedro del Romeral",
+    "lat": 43.10872,
+    "lng": -3.78984
   },
   {
     "nombre": "Ruta del Cares",
